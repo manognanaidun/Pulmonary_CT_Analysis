@@ -1,0 +1,24 @@
+{
+  "scope": "Exploratory validation-only containment analysis",
+  "cases": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "threshold": 0.5,
+  "retraining": false,
+  "heldout_cases_accessed": false,
+  "clipping": "prediction AND supplied reference lung mask",
+  "outside_percent_denominator": "all predicted foreground voxels",
+  "limitations": [
+    "Supplied lung masks are not automatic predictions",
+    "Outside supplied lung does not independently establish clinical error",
+    "Clipped scores are exploratory and do not replace frozen results",
+    "Two validation cases; seed SD is not patient uncertainty",
+    "COVID supporting experiment, not traumatic hemorrhage validation"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "case": "coronacases_007",
+  "method": "CT + supplied lung mask",
+  "seed": 42,
+  "checkpoint_sha256": "e5cfd2002f04d206d4b8cca5a54625e4ce871cc94c06df974881b72b5ed65fb2",
+  "reference_sha256": "4caf5b0f4294f13353f742977b519db2059117d53e7c04b14537661a2102aa29",
+  "prediction_sha256": "c899bbf87353848572281905f65f820cbccb46e4e7203ad6a53aaeebe8690dd9",
+  "model_grid_metric_reproduced": true,
+  "model_grid": {
+    "dice": 0.6520105471324984,
+    "iou": 0.4836911340407844,
+    "precision": 0.5188857412653447,
+    "recall": 0.877017201631495,
+    "predicted_voxels": 19062,
+    "reference_voxels": 11278,
+    "tp": 9891,
+    "fp": 9171,
+    "fn": 1387
+  },
+  "source_grid": {
+    "dice": 0.6320646671203546,
+    "iou": 0.4620574174290776,
+    "precision": 0.5053346780614683,
+    "recall": 0.8436350746599318,
+    "predicted_voxels": 301424,
+    "reference_voxels": 180552,
+    "tp": 152320,
+    "fp": 149104,
+    "fn": 28232
+  },
+  "source_prediction_outside_lung_voxels": 4872,
+  "source_reference_outside_lung_voxels": 0,
+  "limitations": [
+    "One validation case and one fixed seed",
+    "Source-grid and model-grid metrics use different reference sampling",
+    "Upsampling does not recover discarded spatial detail",
+    "No physical volume or surface distances in mm reported",
+    "Supplied reference lung mask used",
+    "COVID supporting experiment, not trauma validation"
+  ]
+}

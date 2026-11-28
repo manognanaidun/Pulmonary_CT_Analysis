@@ -1,0 +1,50 @@
+[
+  {
+    "case": "coronacases_007",
+    "condition": "reference",
+    "source_lung_voxels": 5748299,
+    "source_lung_change_percent": 0.0,
+    "mask_sha256": "252b1c40fdf605c3011d0336cd4c7278870e44fbb6e154353bcb9c085baade78",
+    "source_mask_sha256": "982df9cd9548bb2ca7c25ba97c961b8da9a4d75edaf5160d0fae62d71751d4dc"
+  },
+  {
+    "case": "coronacases_007",
+    "condition": "eroded_1voxel",
+    "source_lung_voxels": 5458680,
+    "source_lung_change_percent": -5.038342647103082,
+    "mask_sha256": "a0bf0830269c5c0ad0602283e11e89dcd46ec9ee5e722065f4ed5a9bc1b83b5f",
+    "source_mask_sha256": "982df9cd9548bb2ca7c25ba97c961b8da9a4d75edaf5160d0fae62d71751d4dc"
+  },
+  {
+    "case": "coronacases_007",
+    "condition": "dilated_1voxel",
+    "source_lung_voxels": 6041777,
+    "source_lung_change_percent": 5.1054755502453855,
+    "mask_sha256": "031b64190d06801007347bc7036a6d43229982af0d5f7ea72b1c66101b531479",
+    "source_mask_sha256": "982df9cd9548bb2ca7c25ba97c961b8da9a4d75edaf5160d0fae62d71751d4dc"
+  },
+  {
+    "case": "coronacases_008",
+    "condition": "reference",
+    "source_lung_voxels": 7284582,
+    "source_lung_change_percent": 0.0,
+    "mask_sha256": "1ec98450d64ddc643b686d98f163c3534865a49d2b9c28d8501d1df536795f9d",
+    "source_mask_sha256": "3eb54b0e9f95b0fa2dab12c86086b7bf72349441ed532adb8d216a45a7b866a2"
+  },
+  {
+    "case": "coronacases_008",
+    "condition": "eroded_1voxel",
+    "source_lung_voxels": 6966167,
+    "source_lung_change_percent": -4.371081278239438,
+    "mask_sha256": "5bb1723309c73d0430d37200cbf4f60fb69706f4a5804019c3027b16360e9fc3",
+    "source_mask_sha256": "3eb54b0e9f95b0fa2dab12c86086b7bf72349441ed532adb8d216a45a7b866a2"
+  },
+  {
+    "case": "coronacases_008",
+    "condition": "dilated_1voxel",
+    "source_lung_voxels": 7607166,
+    "source_lung_change_percent": 4.4283117411541255,
+    "mask_sha256": "21322c480b17e12f7c850b1d5aa99017afe42d829c5798d40abe248c32769ebb",
+    "source_mask_sha256": "3eb54b0e9f95b0fa2dab12c86086b7bf72349441ed532adb8d216a45a7b866a2"
+  }
+]

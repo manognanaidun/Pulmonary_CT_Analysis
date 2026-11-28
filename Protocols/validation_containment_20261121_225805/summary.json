@@ -1,0 +1,29 @@
+[
+  {
+    "method": "baseline",
+    "raw_dice_mean": 0.6090580655338107,
+    "raw_dice_seed_sd": 0.025557316043802642,
+    "clipped_dice_mean": 0.6362988173183592,
+    "clipped_dice_seed_sd": 0.0351544256737543,
+    "outside_lung_percent_mean": 7.188313281576147,
+    "outside_lung_percent_seed_sd": 2.3737913854541772
+  },
+  {
+    "method": "lung_context",
+    "raw_dice_mean": 0.706312428302824,
+    "raw_dice_seed_sd": 0.018089786391387797,
+    "clipped_dice_mean": 0.7091602156245731,
+    "clipped_dice_seed_sd": 0.015893986173716877,
+    "outside_lung_percent_mean": 0.696602656281582,
+    "outside_lung_percent_seed_sd": 0.7425148053553646
+  },
+  {
+    "method": "lung_distance",
+    "raw_dice_mean": 0.6927639715583412,
+    "raw_dice_seed_sd": 0.015584113519094611,
+    "clipped_dice_mean": 0.6939936160868516,
+    "clipped_dice_seed_sd": 0.014227049083373631,
+    "outside_lung_percent_mean": 0.31840272933631386,
+    "outside_lung_percent_seed_sd": 0.4959921662754432
+  }
+]

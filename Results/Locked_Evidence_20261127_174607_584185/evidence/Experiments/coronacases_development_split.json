@@ -1,0 +1,20 @@
+{
+  "train": [
+    "coronacases_001",
+    "coronacases_002",
+    "coronacases_003",
+    "coronacases_004",
+    "coronacases_005",
+    "coronacases_006"
+  ],
+  "validation": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "reserved": [
+    "coronacases_009",
+    "coronacases_010"
+  ],
+  "status": "Provisional case separation; patient independence unverified",
+  "scope": "COVID infection supporting experiment, not trauma validation"
+}

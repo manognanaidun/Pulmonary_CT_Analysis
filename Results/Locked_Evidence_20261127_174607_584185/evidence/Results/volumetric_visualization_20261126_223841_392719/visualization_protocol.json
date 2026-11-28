@@ -1,0 +1,72 @@
+{
+  "method": "Marching cubes at isovalue 0.5",
+  "coordinate_system": "Source NIfTI affine",
+  "lung_display_stride": 4,
+  "lesion_display_stride": 2,
+  "display_only_downsampling": true,
+  "metrics_computed_from_mesh": false,
+  "physical_volume_reported": false,
+  "view_elevation": 8,
+  "view_azimuth": 80,
+  "cases": [
+    9,
+    10
+  ],
+  "mesh_records": [
+    {
+      "case": "coronacases_009",
+      "method": "reference",
+      "source_lesion_voxels": 224197,
+      "lung_mesh_faces": 56020,
+      "lesion_mesh_faces": 39562,
+      "lung_display_stride": 4,
+      "lesion_display_stride": 2
+    },
+    {
+      "case": "coronacases_009",
+      "method": "anatomy",
+      "source_lesion_voxels": 189781,
+      "lung_mesh_faces": 56020,
+      "lesion_mesh_faces": 26858,
+      "lung_display_stride": 4,
+      "lesion_display_stride": 2
+    },
+    {
+      "case": "coronacases_009",
+      "method": "proposed",
+      "source_lesion_voxels": 170952,
+      "lung_mesh_faces": 56020,
+      "lesion_mesh_faces": 24654,
+      "lung_display_stride": 4,
+      "lesion_display_stride": 2
+    },
+    {
+      "case": "coronacases_010",
+      "method": "reference",
+      "source_lesion_voxels": 864062,
+      "lung_mesh_faces": 52402,
+      "lesion_mesh_faces": 131036,
+      "lung_display_stride": 4,
+      "lesion_display_stride": 2
+    },
+    {
+      "case": "coronacases_010",
+      "method": "anatomy",
+      "source_lesion_voxels": 659828,
+      "lung_mesh_faces": 52402,
+      "lesion_mesh_faces": 82496,
+      "lung_display_stride": 4,
+      "lesion_display_stride": 2
+    },
+    {
+      "case": "coronacases_010",
+      "method": "proposed",
+      "source_lesion_voxels": 604376,
+      "lung_mesh_faces": 52402,
+      "lesion_mesh_faces": 76200,
+      "lung_display_stride": 4,
+      "lesion_display_stride": 2
+    }
+  ],
+  "scope": "COVID supporting experiment"
+}

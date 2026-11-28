@@ -1,0 +1,74 @@
+[
+  {
+    "method": "baseline",
+    "condition": "reference",
+    "mean_dice": 0.6090580655338107,
+    "dice_seed_sd": 0.025557316043802642,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "baseline",
+    "condition": "eroded_1voxel",
+    "mean_dice": 0.6090580655338107,
+    "dice_seed_sd": 0.025557316043802642,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "baseline",
+    "condition": "dilated_1voxel",
+    "mean_dice": 0.6090580655338107,
+    "dice_seed_sd": 0.025557316043802642,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "lung_context",
+    "condition": "reference",
+    "mean_dice": 0.706312428302824,
+    "dice_seed_sd": 0.018089786391387797,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "lung_context",
+    "condition": "eroded_1voxel",
+    "mean_dice": 0.7040536920338916,
+    "dice_seed_sd": 0.007300050955426305,
+    "mean_paired_dice_change": -0.0022587362689325077,
+    "paired_change_seed_sd": 0.010937648719526854
+  },
+  {
+    "method": "lung_context",
+    "condition": "dilated_1voxel",
+    "mean_dice": 0.6859545097586746,
+    "dice_seed_sd": 0.03225104506780733,
+    "mean_paired_dice_change": -0.020357918544149627,
+    "paired_change_seed_sd": 0.014206845875617541
+  },
+  {
+    "method": "lung_distance",
+    "condition": "reference",
+    "mean_dice": 0.6927639715583412,
+    "dice_seed_sd": 0.015584113519094611,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "lung_distance",
+    "condition": "eroded_1voxel",
+    "mean_dice": 0.6821551004991266,
+    "dice_seed_sd": 0.015495263479228671,
+    "mean_paired_dice_change": -0.010608871059214542,
+    "paired_change_seed_sd": 0.009740975820668128
+  },
+  {
+    "method": "lung_distance",
+    "condition": "dilated_1voxel",
+    "mean_dice": 0.6909132383314551,
+    "dice_seed_sd": 0.026150741268627882,
+    "mean_paired_dice_change": -0.0018507332268860404,
+    "paired_change_seed_sd": 0.01393321481302371
+  }
+]

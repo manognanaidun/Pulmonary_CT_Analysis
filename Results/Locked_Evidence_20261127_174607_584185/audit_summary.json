@@ -1,0 +1,42 @@
+{
+  "copied_files": 203,
+  "saved_prediction_audits": [
+    {
+      "case": "coronacases_007",
+      "prepared_hash_verified": true,
+      "exact_support_verified": true,
+      "original_dice": 0.5407046691492409,
+      "synthetic_union_dice": 0.5623305876470434,
+      "insertion_coverage": 0.775840597758406,
+      "added_vs_insertion_dice": 0.800771208226221,
+      "saved_mask_comparisons": [
+        {
+          "file": "Synthetic_Experiments\\adaptation_3d_20261126_233406_269334\\Refinement\\20261126_234912_801426\\coronacases_007_refined_masks.npz",
+          "matches_recomputed_refinement": true
+        }
+      ]
+    },
+    {
+      "case": "coronacases_008",
+      "prepared_hash_verified": true,
+      "exact_support_verified": true,
+      "original_dice": 0.6969818805618098,
+      "synthetic_union_dice": 0.697414156309248,
+      "insertion_coverage": 0.7225981055480379,
+      "added_vs_insertion_dice": 0.7092481703260146,
+      "saved_mask_comparisons": [
+        {
+          "file": "Synthetic_Experiments\\adaptation_3d_20261126_233406_269334\\Refinement\\20261126_234912_801426\\coronacases_008_refined_masks.npz",
+          "matches_recomputed_refinement": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "No model inference rerun.",
+    "Split mentions require manual interpretation.",
+    "Historical training access cannot be proven from static logs.",
+    "Not all historical figures are regenerated or verified."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "scope": "Synthetic opacity development comparison; not real hemorrhage validation",
+  "selected_model_epoch": 0,
+  "settings": {
+    "seed_probability": 0.5,
+    "growth_probability": 0.15,
+    "minimum_hu": -750.0,
+    "maximum_hu": 50.0,
+    "max_distance_model_voxels": 2.0,
+    "max_seed_hu_difference": 200.0,
+    "connectivity": 6
+  },
+  "normalization_assumption": "Prepared CT = (clip(HU,-1000,400)+1000)/1400",
+  "source_run": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Synthetic_Experiments\\adaptation_3d_20261126_233406_269334",
+  "source_run_config_sha256": "5fabc482d332fec1daa353e867859ac07399e087f3f57e502887683a783a9e13",
+  "script_sha256": "a1eb3c278b10ea0a18a880c96f6a5132be114e5a988067c3de2e1c73c88b5e9a",
+  "input_hashes": {
+    "coronacases_007": {
+      "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Processed_Data\\CoronaCases128\\coronacases_007.npz": "207117010485a018372f60f76096ef8858ff5152cd2c439a77d37ff27d2db642",
+      "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Synthetic_Experiments\\adaptation_3d_20261126_233406_269334\\coronacases_007_synthetic_reference.npz": "74e89b26dd57581d84172076373b073f88ae78a7c72fa57123a3dd0adefb5ceb",
+      "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Synthetic_Experiments\\adaptation_3d_20261126_233406_269334\\coronacases_007_latest_predictions.npz": "40cf2df00808424dd80cfa520f2e91b84d557d33ec2de17abcce743dcbcbb9ba"
+    },
+    "coronacases_008": {
+      "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Processed_Data\\CoronaCases128\\coronacases_008.npz": "209ca175d7570803e88573f8d1c5381bf8427100ced7b9721dcaee6a67fee9db",
+      "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Synthetic_Experiments\\adaptation_3d_20261126_233406_269334\\coronacases_008_synthetic_reference.npz": "1a7124a38c2d5f7b950690017d5c423969f23c1e218a5260f8edcdb73c4d856d",
+      "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Synthetic_Experiments\\adaptation_3d_20261126_233406_269334\\coronacases_008_latest_predictions.npz": "33c536306cc0144cc2468a473fc96e43ee9089e6b417c8e79680df3a99867cc9"
+    }
+  },
+  "validation_cases": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "reserved_files_opened": false,
+  "parameter_search_performed": false,
+  "inference_used_reference_lesion_masks": false,
+  "growth_counts": [
+    {
+      "case": "coronacases_007",
+      "original": {
+        "seed_voxels": 14981,
+        "added_voxels": 2647
+      },
+      "synthetic": {
+        "seed_voxels": 16021,
+        "added_voxels": 2771
+      }
+    },
+    {
+      "case": "coronacases_008",
+      "original": {
+        "seed_voxels": 28153,
+        "added_voxels": 3856
+      },
+      "synthetic": {
+        "seed_voxels": 28479,
+        "added_voxels": 4011
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "case": "coronacases_007",
+      "method": "selected_3d_model",
+      "original_infection_dice": 0.5375197594768001,
+      "synthetic_union_dice": 0.5555807880095379,
+      "original_infection_precision": 0.41319990469382895,
+      "original_infection_recall": 0.7688419932612165,
+      "synthetic_union_precision": 0.43796992481203006,
+      "synthetic_union_recall": 0.7595467246196833,
+      "added_vs_insertion_dice": 0.7493279569892473,
+      "insertion_coverage": 0.6942714819427148,
+      "original_insertion_coverage": 0.0,
+      "added_predictions_outside_insertion": 255,
+      "inserted_voxels": 1606,
+      "predicted_insertion_voxels": 1115
+    },
+    {
+      "case": "coronacases_007",
+      "method": "selected_3d_plus_refinement",
+      "original_infection_dice": 0.5407046691492409,
+      "synthetic_union_dice": 0.5623305876470434,
+      "original_infection_precision": 0.39937373053486797,
+      "original_infection_recall": 0.8368505054087604,
+      "synthetic_union_precision": 0.4254031455305594,
+      "synthetic_union_recall": 0.8292455759081031,
+      "added_vs_insertion_dice": 0.800771208226221,
+      "insertion_coverage": 0.775840597758406,
+      "original_insertion_coverage": 0.0,
+      "added_predictions_outside_insertion": 260,
+      "inserted_voxels": 1606,
+      "predicted_insertion_voxels": 1246
+    },
+    {
+      "case": "coronacases_008",
+      "method": "selected_3d_model",
+      "original_infection_dice": 0.6768230638778971,
+      "synthetic_union_dice": 0.6751365702450619,
+      "original_infection_precision": 0.6606886657101865,
+      "original_infection_recall": 0.6937652103372349,
+      "synthetic_union_precision": 0.6619691435424958,
+      "synthetic_union_recall": 0.6888384626294143,
+      "added_vs_insertion_dice": 0.6272793581327498,
+      "insertion_coverage": 0.5832205683355887,
+      "original_insertion_coverage": 0.0013531799729364006,
+      "added_predictions_outside_insertion": 202,
+      "inserted_voxels": 739,
+      "predicted_insertion_voxels": 431
+    },
+    {
+      "case": "coronacases_008",
+      "method": "selected_3d_plus_refinement",
+      "original_infection_dice": 0.6969818805618098,
+      "synthetic_union_dice": 0.697414156309248,
+      "original_infection_precision": 0.6484538653366584,
+      "original_infection_recall": 0.753360760227141,
+      "synthetic_union_precision": 0.6507850701525911,
+      "synthetic_union_recall": 0.7512409587292582,
+      "added_vs_insertion_dice": 0.7092481703260146,
+      "insertion_coverage": 0.7225981055480379,
+      "original_insertion_coverage": 0.0013531799729364006,
+      "added_predictions_outside_insertion": 231,
+      "inserted_voxels": 739,
+      "predicted_insertion_voxels": 534
+    }
+  ],
+  "limitations": [
+    "Development cases already inspected; no independent performance claim.",
+    "Limits are in model-grid voxels, not millimetres.",
+    "Intensity conversion relies on original preprocessing convention.",
+    "Nearest-seed similarity can still leak into vessels or infection.",
+    "All baseline predictions are retained; original false positives are not removed.",
+    "Added-prediction Dice is a response diagnostic, not total-lesion segmentation Dice.",
+    "Existing lung mask is a supplied reference anatomy input.",
+    "Display uses array coordinates; anatomical orientation not independently verified."
+  ]
+}

@@ -1,0 +1,4 @@
+metric,value
+Automatic lung Dice,0.9611539282638493
+Infection Dice: supplied lung,0.6876501727704196
+Infection Dice: automatic lung,0.49517653209600526

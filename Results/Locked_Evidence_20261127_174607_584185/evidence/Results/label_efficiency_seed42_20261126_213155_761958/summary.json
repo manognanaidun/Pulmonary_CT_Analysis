@@ -1,0 +1,8 @@
+{
+  "new_training_runs": 12,
+  "reused_full_budget_runs": 4,
+  "total_configurations": 16,
+  "runtime_seconds": 1534.8446297000628,
+  "reserved_cases_accessed": false,
+  "scope": "COVID supporting experiment"
+}

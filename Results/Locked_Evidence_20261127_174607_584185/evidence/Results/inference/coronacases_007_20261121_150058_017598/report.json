@@ -1,0 +1,56 @@
+{
+  "input": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Processed_Data\\CoronaCases128\\coronacases_007.npz",
+  "input_sha256": "207117010485a018372f60f76096ef8858ff5152cd2c439a77d37ff27d2db642",
+  "shape": [
+    249,
+    128,
+    128
+  ],
+  "threshold": 0.5,
+  "threads": 4,
+  "torch_version": "2.15.0+cpu",
+  "target_labels_accessed": false,
+  "selected_slices": [
+    64,
+    119,
+    173
+  ],
+  "slice_selection": "25/50/75% of lung-containing slices",
+  "scope": "COVID supporting experiment, not hemorrhage validation",
+  "limitations": [
+    "Prepared 128x128 arrays only; not raw CT input",
+    "Supplied lung masks required",
+    "Voxel counts are resized-grid counts, not physical volumes",
+    "Forward timing excludes loading, plotting and serialization; not a benchmark",
+    "No ground-truth accuracy computed; no test-time tuning"
+  ],
+  "models": [
+    {
+      "method": "baseline",
+      "seed": 42,
+      "checkpoint_epoch": 5,
+      "checkpoint_sha256": "2750c3bc1c1f191bbe5898d94efd201370aaee538fae409a59a6f0bd06ae1424",
+      "predicted_grid_voxels": 18530,
+      "predicted_grid_voxels_outside_supplied_lung": 2042,
+      "forward_pass_seconds": 1.2885597000131384
+    },
+    {
+      "method": "lung_context",
+      "seed": 42,
+      "checkpoint_epoch": 3,
+      "checkpoint_sha256": "e5cfd2002f04d206d4b8cca5a54625e4ce871cc94c06df974881b72b5ed65fb2",
+      "predicted_grid_voxels": 19062,
+      "predicted_grid_voxels_outside_supplied_lung": 518,
+      "forward_pass_seconds": 1.5445390000240877
+    },
+    {
+      "method": "lung_distance",
+      "seed": 42,
+      "checkpoint_epoch": 3,
+      "checkpoint_sha256": "1dd6798ebdc7ca40f6f4ae790450a0fd5ae39bfe1ff51847fc70f11c89cd8cb4",
+      "predicted_grid_voxels": 13777,
+      "predicted_grid_voxels_outside_supplied_lung": 18,
+      "forward_pass_seconds": 1.5656342000002041
+    }
+  ]
+}

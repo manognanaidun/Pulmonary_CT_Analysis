@@ -1,0 +1,91 @@
+PS C:\Users\manog>
+PS C:\Users\manog> & $projectPython "$benchmark" --root "$root" --run "$adaptRun"
+Original inference: coronacases_007
+  Inference patches 50/135
+  Inference patches 100/135
+  Inference patches 135/135
+Synthetic inference: coronacases_007 seed 1103
+  Inference patches 50/135
+  Inference patches 100/135
+  Inference patches 135/135
+{"case": "coronacases_007", "seed": 1103, "method": "baseline", "inserted_voxels": 824, "mean_inserted_normalized_intensity": 0.2843920588493347, "original_dice": 0.5375197594768001, "synthetic_union_dice": 0.5326942208555666, "insertion_coverage": 0.20752427184466019, "original_insertion_coverage": 0.08737864077669903, "added_vs_insertion_dice": 0.19721115537848605, "added_outside_insertion": 81}
+{"case": "coronacases_007", "seed": 1103, "method": "fixed_refinement", "inserted_voxels": 824, "mean_inserted_normalized_intensity": 0.2843920588493347, "original_dice": 0.5407046691492409, "synthetic_union_dice": 0.5422353170080885, "insertion_coverage": 0.3871359223300971, "original_insertion_coverage": 0.08859223300970874, "added_vs_insertion_dice": 0.42487046632124353, "added_outside_insertion": 88}
+Synthetic inference: coronacases_007 seed 2207
+  Inference patches 50/135
+  Inference patches 100/135
+  Inference patches 135/135
+{"case": "coronacases_007", "seed": 2207, "method": "baseline", "inserted_voxels": 520, "mean_inserted_normalized_intensity": 0.26423367857933044, "original_dice": 0.5375197594768001, "synthetic_union_dice": 0.5373089147873468, "insertion_coverage": 0.3942307692307692, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.5283505154639175, "added_outside_insertion": 51}
+{"case": "coronacases_007", "seed": 2207, "method": "fixed_refinement", "inserted_voxels": 520, "mean_inserted_normalized_intensity": 0.26423367857933044, "original_dice": 0.5407046691492409, "synthetic_union_dice": 0.5440420299575229, "insertion_coverage": 0.575, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.6787741203178207, "added_outside_insertion": 62}
+Synthetic inference: coronacases_007 seed 3301
+  Inference patches 50/135
+  Inference patches 100/135
+  Inference patches 135/135
+{"case": "coronacases_007", "seed": 3301, "method": "baseline", "inserted_voxels": 739, "mean_inserted_normalized_intensity": 0.27095431089401245, "original_dice": 0.5375197594768001, "synthetic_union_dice": 0.5359076145795741, "insertion_coverage": 0.3234100135317997, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.48040201005025124, "added_outside_insertion": 17}
+{"case": "coronacases_007", "seed": 3301, "method": "fixed_refinement", "inserted_voxels": 739, "mean_inserted_normalized_intensity": 0.27095431089401245, "original_dice": 0.5407046691492409, "synthetic_union_dice": 0.541444147752559, "insertion_coverage": 0.39918809201623817, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.5613701236917221, "added_outside_insertion": 17}
+Synthetic inference: coronacases_007 seed 4409
+  Inference patches 50/135
+  Inference patches 100/135
+  Inference patches 135/135
+{"case": "coronacases_007", "seed": 4409, "method": "baseline", "inserted_voxels": 1149, "mean_inserted_normalized_intensity": 0.3233124017715454, "original_dice": 0.5375197594768001, "synthetic_union_dice": 0.5478507349288448, "insertion_coverage": 0.618798955613577, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.6953545232273839, "added_outside_insertion": 185}
+{"case": "coronacases_007", "seed": 4409, "method": "fixed_refinement", "inserted_voxels": 1149, "mean_inserted_normalized_intensity": 0.3233124017715454, "original_dice": 0.5407046691492409, "synthetic_union_dice": 0.5525253893026405, "insertion_coverage": 0.6771105308964317, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.7294889826535396, "added_outside_insertion": 206}
+Synthetic inference: coronacases_007 seed 5501
+  Inference patches 50/135
+  Inference patches 100/135
+  Inference patches 135/135
+{"case": "coronacases_007", "seed": 5501, "method": "baseline", "inserted_voxels": 622, "mean_inserted_normalized_intensity": 0.26608937978744507, "original_dice": 0.5375197594768001, "synthetic_union_dice": 0.5389841668911436, "insertion_coverage": 0.5353697749196141, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.578125, "added_outside_insertion": 197}
+{"case": "coronacases_007", "seed": 5501, "method": "fixed_refinement", "inserted_voxels": 622, "mean_inserted_normalized_intensity": 0.26608937978744507, "original_dice": 0.5407046691492409, "synthetic_union_dice": 0.5461576708469146, "insertion_coverage": 0.7202572347266881, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.6787878787878788, "added_outside_insertion": 250}
+Synthetic inference: coronacases_007 seed 6607
+  Inference patches 50/135
+  Inference patches 100/135
+  Inference patches 135/135
+{"case": "coronacases_007", "seed": 6607, "method": "baseline", "inserted_voxels": 488, "mean_inserted_normalized_intensity": 0.3096310794353485, "original_dice": 0.5375197594768001, "synthetic_union_dice": 0.5407709859493215, "insertion_coverage": 0.6721311475409836, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.5899280575539568, "added_outside_insertion": 296}
+{"case": "coronacases_007", "seed": 6607, "method": "fixed_refinement", "inserted_voxels": 488, "mean_inserted_normalized_intensity": 0.3096310794353485, "original_dice": 0.5407046691492409, "synthetic_union_dice": 0.545727136431784, "insertion_coverage": 0.7766393442622951, "original_insertion_coverage": 0.00819672131147541, "added_vs_insertion_dice": 0.6388415672913118, "added_outside_insertion": 311}
+Original inference: coronacases_008
+  Inference patches 50/162
+  Inference patches 100/162
+  Inference patches 150/162
+  Inference patches 162/162
+Synthetic inference: coronacases_008 seed 1103
+  Inference patches 50/162
+  Inference patches 100/162
+  Inference patches 150/162
+  Inference patches 162/162
+{"case": "coronacases_008", "seed": 1103, "method": "baseline", "inserted_voxels": 828, "mean_inserted_normalized_intensity": 0.2657090723514557, "original_dice": 0.6768230638778971, "synthetic_union_dice": 0.6705801971638523, "insertion_coverage": 0.07608695652173914, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.12352941176470589, "added_outside_insertion": 129}
+{"case": "coronacases_008", "seed": 1103, "method": "fixed_refinement", "inserted_voxels": 828, "mean_inserted_normalized_intensity": 0.2657090723514557, "original_dice": 0.6969818805618098, "synthetic_union_dice": 0.6919233311302049, "insertion_coverage": 0.16666666666666666, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.2497737556561086, "added_outside_insertion": 139}
+Synthetic inference: coronacases_008 seed 2207
+  Inference patches 50/162
+  Inference patches 100/162
+  Inference patches 150/162
+  Inference patches 162/162
+{"case": "coronacases_008", "seed": 2207, "method": "baseline", "inserted_voxels": 547, "mean_inserted_normalized_intensity": 0.2636265754699707, "original_dice": 0.6768230638778971, "synthetic_union_dice": 0.6769990513922214, "insertion_coverage": 0.5301645338208409, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.5829145728643216, "added_outside_insertion": 158}
+{"case": "coronacases_008", "seed": 2207, "method": "fixed_refinement", "inserted_voxels": 547, "mean_inserted_normalized_intensity": 0.2636265754699707, "original_dice": 0.6969818805618098, "synthetic_union_dice": 0.6973574519326197, "insertion_coverage": 0.5904936014625228, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.6296296296296297, "added_outside_insertion": 156}
+Synthetic inference: coronacases_008 seed 3301
+  Inference patches 50/162
+  Inference patches 100/162
+  Inference patches 150/162
+  Inference patches 162/162
+{"case": "coronacases_008", "seed": 3301, "method": "baseline", "inserted_voxels": 402, "mean_inserted_normalized_intensity": 0.27959251403808594, "original_dice": 0.6768230638778971, "synthetic_union_dice": 0.6747079201671833, "insertion_coverage": 0.26616915422885573, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.3970315398886827, "added_outside_insertion": 30}
+{"case": "coronacases_008", "seed": 3301, "method": "fixed_refinement", "inserted_voxels": 402, "mean_inserted_normalized_intensity": 0.27959251403808594, "original_dice": 0.6969818805618098, "synthetic_union_dice": 0.6962023633874334, "insertion_coverage": 0.4626865671641791, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.5990338164251208, "added_outside_insertion": 33}
+Synthetic inference: coronacases_008 seed 4409
+  Inference patches 50/162
+  Inference patches 100/162
+  Inference patches 150/162
+  Inference patches 162/162
+{"case": "coronacases_008", "seed": 4409, "method": "baseline", "inserted_voxels": 798, "mean_inserted_normalized_intensity": 0.3035210967063904, "original_dice": 0.6768230638778971, "synthetic_union_dice": 0.6753823521247952, "insertion_coverage": 0.47869674185463656, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.5904173106646059, "added_outside_insertion": 114}
+{"case": "coronacases_008", "seed": 4409, "method": "fixed_refinement", "inserted_voxels": 798, "mean_inserted_normalized_intensity": 0.3035210967063904, "original_dice": 0.6969818805618098, "synthetic_union_dice": 0.6970900862976216, "insertion_coverage": 0.6115288220551378, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.6971428571428572, "added_outside_insertion": 114}
+Synthetic inference: coronacases_008 seed 5501
+  Inference patches 50/162
+  Inference patches 100/162
+  Inference patches 150/162
+  Inference patches 162/162
+{"case": "coronacases_008", "seed": 5501, "method": "baseline", "inserted_voxels": 544, "mean_inserted_normalized_intensity": 0.20933908224105835, "original_dice": 0.6768230638778971, "synthetic_union_dice": 0.6724959363264391, "insertion_coverage": 0.09191176470588236, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.16447368421052633, "added_outside_insertion": 14}
+{"case": "coronacases_008", "seed": 5501, "method": "fixed_refinement", "inserted_voxels": 544, "mean_inserted_normalized_intensity": 0.20933908224105835, "original_dice": 0.6969818805618098, "synthetic_union_dice": 0.69460632691261, "insertion_coverage": 0.2922794117647059, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.4435146443514644, "added_outside_insertion": 14}
+Synthetic inference: coronacases_008 seed 6607
+  Inference patches 50/162
+  Inference patches 100/162
+  Inference patches 150/162
+  Inference patches 162/162
+{"case": "coronacases_008", "seed": 6607, "method": "baseline", "inserted_voxels": 1029, "mean_inserted_normalized_intensity": 0.28266292810440063, "original_dice": 0.6768230638778971, "synthetic_union_dice": 0.6769698225260686, "insertion_coverage": 0.6326530612244898, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.6996238581407845, "added_outside_insertion": 181}
+{"case": "coronacases_008", "seed": 6607, "method": "fixed_refinement", "inserted_voxels": 1029, "mean_inserted_normalized_intensity": 0.28266292810440063, "original_dice": 0.6969818805618098, "synthetic_union_dice": 0.6981544788924253, "insertion_coverage": 0.7278911564625851, "original_insertion_coverage": 0.0, "added_vs_insertion_dice": 0.760792280345353, "added_outside_insertion": 191}
+ROBUSTNESS COMPLETE: C:\Users\manog\OneDrive\Documents\Masters Projects\DIP\Pulmonary_CT_Project\Synthetic_Experiments\adaptation_3d_20261126_233406_269334\Robustness\20261127_004151_615901
+PS C:\Users\manog>

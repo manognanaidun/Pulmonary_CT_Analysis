@@ -1,0 +1,8 @@
+{
+  "evaluation_grid": "128x128 in-plane, all slices",
+  "threshold": 0.5,
+  "figure_selection": "Same reference-positive slice positions for every model",
+  "physical_volume": "Not reported; spatial units remain unverified",
+  "scope": "Development validation on COVID infection, not contusion",
+  "reserved_cases_evaluated": false
+}

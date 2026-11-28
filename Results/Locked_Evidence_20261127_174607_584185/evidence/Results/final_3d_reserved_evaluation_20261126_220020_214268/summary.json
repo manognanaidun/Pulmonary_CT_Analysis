@@ -1,0 +1,21 @@
+{
+  "models_evaluated": 17,
+  "reserved_cases": [
+    "coronacases_009",
+    "coronacases_010"
+  ],
+  "model_case_evaluations": 34,
+  "training_performed": false,
+  "threshold_tuning_performed": false,
+  "runtime_seconds": 346.3905342000071,
+  "scope": "COVID supporting experiment",
+  "limitations": [
+    "Single model seed",
+    "Single nested label subset sequence",
+    "Two reserved cases",
+    "Reserved cases previously evaluated in 2D study",
+    "Supplied lung masks required by anatomical models",
+    "Patient independence not independently verified",
+    "Not trauma-specific validation"
+  ]
+}

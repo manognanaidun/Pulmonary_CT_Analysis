@@ -1,0 +1,46 @@
+{
+  "experiment": "E1",
+  "architecture": "Compact 3D U-Net",
+  "input_channels": 1,
+  "base_channels": 8,
+  "seed": 42,
+  "checkpoint": "Experiments/unet3d_baseline_seed42_20261126_193943_513807/best_model.pt",
+  "checkpoint_sha256": "f8a19607543ed46931a68e18988e54c14dfd43db3de687200df8f71cc8fe64e9",
+  "checkpoint_epoch": 4,
+  "patch_size": [
+    32,
+    64,
+    64
+  ],
+  "stride": [
+    16,
+    32,
+    32
+  ],
+  "overlap_fraction": 0.5,
+  "reconstruction": "Gaussian-weighted probability averaging",
+  "gaussian_sigma_normalized": 0.4,
+  "minimum_gaussian_weight": 0.001,
+  "threshold": 0.675,
+  "validation_metrics": {
+    "method": "overlap_gaussian",
+    "threshold": 0.675,
+    "mean_dice": 0.588760062438896,
+    "mean_precision": 0.5790385745902614,
+    "mean_recall": 0.6208768360529745
+  },
+  "validation_cases": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "reserved_cases_accessed": false,
+  "scope": "COVID supporting experiment",
+  "status": "Frozen development baseline",
+  "limitations": [
+    "One training seed",
+    "Two validation cases",
+    "Inference parameters selected on validation data",
+    "Not an independent performance estimate",
+    "Not traumatic hemorrhage validation"
+  ]
+}

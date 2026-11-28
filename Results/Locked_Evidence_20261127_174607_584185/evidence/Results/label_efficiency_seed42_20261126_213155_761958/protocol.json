@@ -1,0 +1,54 @@
+{
+  "seed": 42,
+  "subset_selection_seed": 2026,
+  "label_budgets": {
+    "1": [
+      "coronacases_001"
+    ],
+    "2": [
+      "coronacases_001",
+      "coronacases_002"
+    ],
+    "3": [
+      "coronacases_001",
+      "coronacases_002",
+      "coronacases_006"
+    ],
+    "6": [
+      "coronacases_001",
+      "coronacases_002",
+      "coronacases_006",
+      "coronacases_004",
+      "coronacases_005",
+      "coronacases_003"
+    ]
+  },
+  "validation": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "reserved": [
+    "coronacases_009",
+    "coronacases_010"
+  ],
+  "supervised_updates_per_run": 600,
+  "ssl_pretraining_cases": [
+    "coronacases_001",
+    "coronacases_002",
+    "coronacases_003",
+    "coronacases_004",
+    "coronacases_005",
+    "coronacases_006"
+  ],
+  "ssl_pretraining_labels_used": false,
+  "subset_repetitions": 1,
+  "scope": "COVID supporting experiment",
+  "limitations": [
+    "One nested subset sequence",
+    "One model seed",
+    "Actual budgets are 16.7, 33.3, 50 and 100 percent",
+    "SSL methods use all six unlabeled training volumes",
+    "Validation-selected inference parameters",
+    "No trauma-specific validation"
+  ]
+}

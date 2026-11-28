@@ -1,0 +1,7 @@
+{
+  "best_validation_dice": 0.3802875588972346,
+  "total_runtime_seconds": 78.54856530018151,
+  "epochs_completed": 5,
+  "reserved_cases_accessed": false,
+  "scope": "COVID supporting experiment, not trauma validation"
+}

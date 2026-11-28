@@ -1,0 +1,31 @@
+{
+  "architecture": "Compact 3D U-Net",
+  "device": "CPU",
+  "threads": 4,
+  "trainable_parameters": 85017,
+  "input_shape": [
+    1,
+    1,
+    32,
+    64,
+    64
+  ],
+  "output_shape": [
+    1,
+    1,
+    32,
+    64,
+    64
+  ],
+  "mean_training_step_seconds": 0.5803398600313813,
+  "training_step_seconds": [
+    0.575571299996227,
+    0.557232900056988,
+    0.5953896001446992,
+    0.5610793998930603,
+    0.6124261000659317
+  ],
+  "data": "Synthetic tensors",
+  "purpose": "Architecture and CPU feasibility test",
+  "clinical_performance_evaluated": false
+}

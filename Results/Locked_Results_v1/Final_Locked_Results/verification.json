@@ -1,0 +1,8 @@
+{
+  "log_records": 24,
+  "paired_examples": 12,
+  "patients": 2,
+  "coverage_improved_pairs": 12,
+  "added_dice_improved_pairs": 12,
+  "status": "Arithmetic and log consistency checked; model outputs not independently recomputed."
+}

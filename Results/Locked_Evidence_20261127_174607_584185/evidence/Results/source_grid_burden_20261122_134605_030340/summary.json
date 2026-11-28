@@ -1,0 +1,17 @@
+{
+  "cases": 2,
+  "seed": 42,
+  "mean_absolute_error_percentage_points": 1.2948993563098956,
+  "mean_signed_error_percentage_points": 1.2948993563098956,
+  "definition": "100 * infection foreground voxels inside supplied lung / supplied lung foreground voxels, on original grid",
+  "physical_volume_ml": null,
+  "limitations": [
+    "Two validation cases, one fixed seed; exploratory evaluation",
+    "Supplied lung segmentation required",
+    "Predictions are intersected with lung only for burden calculation",
+    "Saved predictions and previously reported Dice remain unchanged",
+    "Percentage measures spatial extent, not clinical severity",
+    "No mL estimate because spatial units are unverified",
+    "COVID infection quantification, not hemorrhage quantification"
+  ]
+}

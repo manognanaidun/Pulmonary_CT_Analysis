@@ -1,0 +1,39 @@
+{
+  "architecture": "CompactUNet",
+  "activation": "LeakyReLU(0.01)",
+  "base": 8,
+  "input": "lung_context: supplied reference lung anatomy",
+  "epochs": 5,
+  "batch_size": 4,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "seed": 42,
+  "threshold": 0.5,
+  "evaluation": "Per-case volumetric Dice on resized 128x128 grid",
+  "split": {
+    "train": [
+      "coronacases_001",
+      "coronacases_002",
+      "coronacases_003",
+      "coronacases_004",
+      "coronacases_005",
+      "coronacases_006"
+    ],
+    "validation": [
+      "coronacases_007",
+      "coronacases_008"
+    ],
+    "reserved": [
+      "coronacases_009",
+      "coronacases_010"
+    ],
+    "status": "Provisional case separation; patient independence unverified",
+    "scope": "COVID infection supporting experiment, not trauma validation"
+  },
+  "torch_version": "2.15.0+cpu",
+  "limitations": [
+    "Short development trial, not final evaluation",
+    "Patient independence and source units remain unverified",
+    "No contusion performance established"
+  ]
+}

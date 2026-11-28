@@ -1,0 +1,36 @@
+{
+  "task": "Automatic binary lung segmentation",
+  "input": "Prepared CT only",
+  "target": "Supplied lung mask union",
+  "architecture": "CompactUNet, base=8, LeakyReLU(0.01)",
+  "seed": 42,
+  "epochs": 5,
+  "batch_size": 8,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "threshold": 0.5,
+  "training_cases": [
+    "coronacases_001",
+    "coronacases_002",
+    "coronacases_003",
+    "coronacases_004",
+    "coronacases_005",
+    "coronacases_006"
+  ],
+  "validation_cases": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "checkpoint_selection": "Highest validation case-mean lung Dice",
+  "evaluation_grid": "128x128, all slices",
+  "heldout_cases_accessed": false,
+  "infection_labels_accessed": false,
+  "torch_version": "2.15.0+cpu",
+  "limitations": [
+    "Small-cohort development component, one seed",
+    "Case-to-patient mapping not independently audited",
+    "Validation lung Dice does not establish downstream infection accuracy",
+    "Diseased peripheral lung coverage requires inspection",
+    "No trauma validation"
+  ]
+}

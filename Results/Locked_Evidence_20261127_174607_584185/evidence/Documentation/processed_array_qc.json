@@ -1,0 +1,122 @@
+[
+  {
+    "case": "coronacases_001",
+    "shape": [
+      301,
+      128,
+      128
+    ],
+    "positive_slices": 161,
+    "displayed_slice": 158,
+    "processed_ct_sha256": "61cff2997077379e838f5448d700c26e6eee4dda2aa19b296234ca47bea6af65",
+    "arrays_pass": true
+  },
+  {
+    "case": "coronacases_002",
+    "shape": [
+      200,
+      128,
+      128
+    ],
+    "positive_slices": 143,
+    "displayed_slice": 96,
+    "processed_ct_sha256": "a527e171c2913823b3396f991e42e991fbf612e9e47578fec3574f8640a93c91",
+    "arrays_pass": true
+  },
+  {
+    "case": "coronacases_003",
+    "shape": [
+      200,
+      128,
+      128
+    ],
+    "positive_slices": 137,
+    "displayed_slice": 110,
+    "processed_ct_sha256": "27aa5dd7e9589272d0d434b9d381a7c073506d135332f834463c329e7daad8ed",
+    "arrays_pass": true
+  },
+  {
+    "case": "coronacases_004",
+    "shape": [
+      270,
+      128,
+      128
+    ],
+    "positive_slices": 113,
+    "displayed_slice": 118,
+    "processed_ct_sha256": "02c00cfe7214fa81394f57e6c4f379131b172f7e8b0e94c1a639fe2241d69a9e",
+    "arrays_pass": true
+  },
+  {
+    "case": "coronacases_005",
+    "shape": [
+      290,
+      128,
+      128
+    ],
+    "positive_slices": 116,
+    "displayed_slice": 117,
+    "processed_ct_sha256": "fa297ba0065c0347e2d3866b16cca4ed59a923bd1633cba12519fe9cdbd10885",
+    "arrays_pass": true
+  },
+  {
+    "case": "coronacases_006",
+    "shape": [
+      213,
+      128,
+      128
+    ],
+    "positive_slices": 70,
+    "displayed_slice": 80,
+    "processed_ct_sha256": "b0202f14bd1bbc5088ca871f3c93bcba09ef30452261593246d3e2852d0d69bd",
+    "arrays_pass": true
+  },
+  {
+    "case": "coronacases_007",
+    "shape": [
+      249,
+      128,
+      128
+    ],
+    "positive_slices": 93,
+    "displayed_slice": 114,
+    "processed_ct_sha256": "7bd9889e918460d6b1be8f373adf879cab879dc40a75c83604d6c201b6b476e2",
+    "arrays_pass": true
+  },
+  {
+    "case": "coronacases_008",
+    "shape": [
+      301,
+      128,
+      128
+    ],
+    "positive_slices": 216,
+    "displayed_slice": 156,
+    "processed_ct_sha256": "fc55871173026cf9ded709edc5f23dc2b8da7ad6b3b4fbd82349c1a94262c501",
+    "arrays_pass": true
+  },
+  {
+    "case": "coronacases_009",
+    "shape": [
+      256,
+      128,
+      128
+    ],
+    "positive_slices": 111,
+    "displayed_slice": 139,
+    "processed_ct_sha256": "1aae5301fb28d5bd47bcd909ea8bf500bf75c2d20a764cb789106a6c8bbd091a",
+    "arrays_pass": true
+  },
+  {
+    "case": "coronacases_010",
+    "shape": [
+      301,
+      128,
+      128
+    ],
+    "positive_slices": 191,
+    "displayed_slice": 170,
+    "processed_ct_sha256": "eb2b281abb6c477b30b11b37ca0244b39ed83af9b037f48a9dc91c2392f6a48d",
+    "arrays_pass": true
+  }
+]

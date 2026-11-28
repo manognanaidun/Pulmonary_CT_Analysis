@@ -1,0 +1,10 @@
+{
+  "baseline_selection_score": 0.6112650454023243,
+  "best_development_selection_score": 0.6112650454023243,
+  "selected_epoch": 0,
+  "selected_baseline": true,
+  "runtime_seconds": 219.60472840000875,
+  "reserved_files_opened": false,
+  "scope": "SYNTHETIC OPACITY ADAPTATION; NOT HEMORRHAGE VALIDATION",
+  "independent_test_performed": false
+}

@@ -1,0 +1,42 @@
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Medical imaging datasets
+*.nii
+*.nii.gz
+*.dcm
+*.dicom
+*.npy
+*.npz
+Data/
+Datasets/
+Raw_Data/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+Checkpoints/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Temporary and system files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

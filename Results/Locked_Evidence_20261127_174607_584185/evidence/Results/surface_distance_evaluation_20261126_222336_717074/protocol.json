@@ -1,0 +1,34 @@
+{
+  "source": "Results/final_anatomical_quantification_20261126_221215_030207",
+  "evaluation_grid": "Original NIfTI grid",
+  "cases": [
+    9,
+    10
+  ],
+  "models": [
+    "unet",
+    "supervised",
+    "ssl",
+    "anatomy",
+    "proposed"
+  ],
+  "surface_definition": "Binary mask minus 6-connected erosion",
+  "hd95_definition": "Maximum of the two directed 95th percentiles",
+  "hd100_definition": "Maximum of both directed surface distances",
+  "assd_definition": "Mean of pooled bidirectional surface distances",
+  "surface_dice_definition": "Fraction of surface voxel centers within tolerance",
+  "surface_dice_area_weighted": false,
+  "distance_sampling": "Source affine axis norms",
+  "distance_units": "Unverified affine header units, not mm",
+  "surface_dice_tolerances": [
+    1.0,
+    2.0,
+    3.0
+  ],
+  "empty_mask_policy": "Undefined metrics recorded as null",
+  "synthetic_tests": "PASS",
+  "training_performed": false,
+  "threshold_changes": false,
+  "runtime_seconds": 76.12157449987717,
+  "scope": "COVID supporting experiment"
+}

@@ -1,0 +1,94 @@
+{
+  "methods": {
+    "baseline": [
+      "ct"
+    ],
+    "lung_context": [
+      "ct",
+      "lung"
+    ],
+    "lung_distance": [
+      "ct",
+      "lung",
+      "distance"
+    ]
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "reserved_cases": [
+    "coronacases_009",
+    "coronacases_010"
+  ],
+  "threshold": 0.5,
+  "checkpoint_selection": "Best validation mean Dice within five epochs",
+  "postprocessing": "None",
+  "evaluation_grid": "128x128 in-plane, every source slice",
+  "primary_metric": "Per-case volumetric Dice; equal mean across cases",
+  "reporting": "All seeds; no selection by held-out performance",
+  "scope": "COVID infection supporting experiment, not trauma validation",
+  "limitations": [
+    "Two held-out cases only",
+    "Case-to-patient mapping not independently verified",
+    "Reference lung masks supplied to anatomical-input models",
+    "Physical units and acquisition incompletely verified"
+  ],
+  "checkpoints": [
+    {
+      "method": "baseline",
+      "seed": 42,
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Experiments\\baseline_leaky_trial_20261120_225949_196800\\best_model.pt",
+      "sha256": "2750c3bc1c1f191bbe5898d94efd201370aaee538fae409a59a6f0bd06ae1424"
+    },
+    {
+      "method": "baseline",
+      "seed": 43,
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Experiments\\baseline_leaky_seed43_trial_20261121_122454_044687\\best_model.pt",
+      "sha256": "a5c6454dd873475bf8aea301a336543d3ebe5196c797ca06bc4307acfa3dea9d"
+    },
+    {
+      "method": "baseline",
+      "seed": 44,
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Experiments\\baseline_leaky_seed44_trial_20261121_131307_886320\\best_model.pt",
+      "sha256": "eaf0f08c331b5520d49b42e1b036cb1dde74ae9ebeb8a8ca7b61a40fd03b82db"
+    },
+    {
+      "method": "lung_context",
+      "seed": 42,
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Experiments\\lung_context_leaky_trial_20261120_230918_359744\\best_model.pt",
+      "sha256": "e5cfd2002f04d206d4b8cca5a54625e4ce871cc94c06df974881b72b5ed65fb2"
+    },
+    {
+      "method": "lung_context",
+      "seed": 43,
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Experiments\\lung_context_leaky_seed43_trial_20261121_122845_383603\\best_model.pt",
+      "sha256": "ed671edbb3c4b34f7e40ec32e23fd591be15e6759e6fccbbd3d30ddcabad8c6e"
+    },
+    {
+      "method": "lung_context",
+      "seed": 44,
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Experiments\\lung_context_leaky_seed44_trial_20261121_133247_868848\\best_model.pt",
+      "sha256": "8ec4abaafa9e47ba89563a0d919326a750b6e1d4b25d6325f97f94b60752de4a"
+    },
+    {
+      "method": "lung_distance",
+      "seed": 42,
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Experiments\\lung_distance_leaky_trial_20261120_232733_595793\\best_model.pt",
+      "sha256": "1dd6798ebdc7ca40f6f4ae790450a0fd5ae39bfe1ff51847fc70f11c89cd8cb4"
+    },
+    {
+      "method": "lung_distance",
+      "seed": 43,
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Experiments\\lung_distance_leaky_seed43_trial_20261121_124659_039345\\best_model.pt",
+      "sha256": "07d39c49ce2fec4674af15beb3131d3999c6bae6a8ab00bab04a97ab7debd356"
+    },
+    {
+      "method": "lung_distance",
+      "seed": 44,
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Experiments\\lung_distance_leaky_seed44_trial_20261121_135546_930762\\best_model.pt",
+      "sha256": "951b8199853821c5e9784bbb75a0c766e6c749b704f265c90f9722dc2b2b22c2"
+    }
+  ]
+}

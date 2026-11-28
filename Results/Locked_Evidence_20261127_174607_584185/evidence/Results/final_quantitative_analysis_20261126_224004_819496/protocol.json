@@ -1,0 +1,32 @@
+{
+  "scope": "COVID supporting experiment",
+  "cases": [
+    "coronacases_009",
+    "coronacases_010"
+  ],
+  "models": [
+    "unet",
+    "supervised",
+    "ssl",
+    "anatomy",
+    "proposed"
+  ],
+  "physical_volume_formula": "Voxel count times absolute affine determinant divided by 1000",
+  "volume_units": "mL, conditional on mask-header metadata",
+  "ct_spatial_units": "unknown",
+  "annotation_mask_spatial_units": "mm",
+  "acquisition_level_verification": false,
+  "volume_estimates_provisional": true,
+  "surface_distances": "Original affine-derived header units retained",
+  "runtime_comparison": "Observed pipeline wall-clock time; not isolated kernel timing",
+  "ssl_pretraining_runtime_shared": "One pretrained encoder reused by SSL and proposed models",
+  "training_performed": false,
+  "threshold_changes": false,
+  "limitations": [
+    "Two reserved cases",
+    "Single 3D model seed",
+    "Supplied lung masks",
+    "No trauma-specific diagnostic validation",
+    "No independent acquisition metadata verification"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ct": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\archive\\ct_scans\\coronacases_org_008.nii",
+  "lung": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\archive\\lung_mask\\coronacases_008.nii",
+  "ct_sha256": "4700dce66d8bba97bd7863fa2c6987aaa17970b8ae4ddbda06da4eeeb95fefd9",
+  "lung_sha256": "3eb54b0e9f95b0fa2dab12c86086b7bf72349441ed532adb8d216a45a7b866a2",
+  "checkpoint_sha256": "e5cfd2002f04d206d4b8cca5a54625e4ce871cc94c06df974881b72b5ed65fb2",
+  "method": "CT + supplied lung mask",
+  "seed": 42,
+  "source_shape": [
+    512,
+    512,
+    301
+  ],
+  "source_axis_codes": [
+    "L",
+    "A",
+    "S"
+  ],
+  "source_spatial_unit": "unknown",
+  "prepared_inputs_verified": true,
+  "threshold": 0.5,
+  "source_grid_predicted_voxels": 595654,
+  "export_geometry_and_data_verified": true,
+  "physical_volume_ml": null,
+  "restoration": "Bilinear probability upsampling, then threshold",
+  "limitations": [
+    "Input intensity units and acquisition eligibility require verification",
+    "Supplied lung mask required; not fully automatic",
+    "No orientation canonicalization; arbitrary acquisition orientations are not validated",
+    "Source-grid export does not recover detail lost at 128x128",
+    "Source-grid masks differ from resizing thresholded model-grid masks",
+    "No infection labels read; no accuracy metrics calculated",
+    "No physical volume reported until units are verified",
+    "COVID supporting experiment, not traumatic hemorrhage validation"
+  ]
+}

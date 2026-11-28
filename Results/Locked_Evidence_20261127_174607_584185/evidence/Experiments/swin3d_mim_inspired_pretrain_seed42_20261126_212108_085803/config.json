@@ -1,0 +1,40 @@
+{
+  "method": "MiM-inspired two-scale masked reconstruction",
+  "reference_doi": "10.1109/TMI.2025.3564382",
+  "exact_published_reproduction": false,
+  "architecture": "Compact Swin-inspired 3D",
+  "patch_size": [
+    32,
+    64,
+    64
+  ],
+  "fine_mask_block": [
+    4,
+    4,
+    4
+  ],
+  "coarse_mask_block": [
+    8,
+    8,
+    8
+  ],
+  "expected_mask_fraction": 0.5,
+  "alignment_weight": 0.1,
+  "epochs": 5,
+  "steps_per_epoch": 120,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "training_cases": [
+    "coronacases_001",
+    "coronacases_002",
+    "coronacases_003",
+    "coronacases_004",
+    "coronacases_005",
+    "coronacases_006"
+  ],
+  "infection_labels_used": false,
+  "lung_labels_used": false,
+  "reserved_cases_accessed": false,
+  "device": "CPU",
+  "scope": "COVID supporting experiment"
+}

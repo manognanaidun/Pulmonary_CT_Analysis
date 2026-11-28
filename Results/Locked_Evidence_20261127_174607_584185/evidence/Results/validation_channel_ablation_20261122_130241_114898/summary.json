@@ -1,0 +1,122 @@
+[
+  {
+    "method": "baseline",
+    "condition": "reference",
+    "mean_dice": 0.6090580655338107,
+    "dice_seed_sd": 0.025557316043802642,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "baseline",
+    "condition": "lung_only_eroded",
+    "mean_dice": 0.6090580655338107,
+    "dice_seed_sd": 0.025557316043802642,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "baseline",
+    "condition": "lung_only_dilated",
+    "mean_dice": 0.6090580655338107,
+    "dice_seed_sd": 0.025557316043802642,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "baseline",
+    "condition": "distance_only_eroded",
+    "mean_dice": 0.6090580655338107,
+    "dice_seed_sd": 0.025557316043802642,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "baseline",
+    "condition": "distance_only_dilated",
+    "mean_dice": 0.6090580655338107,
+    "dice_seed_sd": 0.025557316043802642,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "lung_context",
+    "condition": "reference",
+    "mean_dice": 0.706312428302824,
+    "dice_seed_sd": 0.018089786391387797,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "lung_context",
+    "condition": "lung_only_eroded",
+    "mean_dice": 0.7040536920338916,
+    "dice_seed_sd": 0.007300050955426305,
+    "mean_paired_dice_change": -0.0022587362689325077,
+    "paired_change_seed_sd": 0.010937648719526854
+  },
+  {
+    "method": "lung_context",
+    "condition": "lung_only_dilated",
+    "mean_dice": 0.6859545097586746,
+    "dice_seed_sd": 0.03225104506780733,
+    "mean_paired_dice_change": -0.020357918544149627,
+    "paired_change_seed_sd": 0.014206845875617541
+  },
+  {
+    "method": "lung_context",
+    "condition": "distance_only_eroded",
+    "mean_dice": 0.706312428302824,
+    "dice_seed_sd": 0.018089786391387797,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "lung_context",
+    "condition": "distance_only_dilated",
+    "mean_dice": 0.706312428302824,
+    "dice_seed_sd": 0.018089786391387797,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "lung_distance",
+    "condition": "reference",
+    "mean_dice": 0.6927639715583412,
+    "dice_seed_sd": 0.015584113519094611,
+    "mean_paired_dice_change": 0.0,
+    "paired_change_seed_sd": 0.0
+  },
+  {
+    "method": "lung_distance",
+    "condition": "lung_only_eroded",
+    "mean_dice": 0.683415479163766,
+    "dice_seed_sd": 0.015793719817103515,
+    "mean_paired_dice_change": -0.009348492394575322,
+    "paired_change_seed_sd": 0.008679006539002457
+  },
+  {
+    "method": "lung_distance",
+    "condition": "lung_only_dilated",
+    "mean_dice": 0.691649711122064,
+    "dice_seed_sd": 0.025060044034518936,
+    "mean_paired_dice_change": -0.0011142604362772885,
+    "paired_change_seed_sd": 0.012887085987723921
+  },
+  {
+    "method": "lung_distance",
+    "condition": "distance_only_eroded",
+    "mean_dice": 0.6919923674661272,
+    "dice_seed_sd": 0.014569777671990913,
+    "mean_paired_dice_change": -0.000771604092213977,
+    "paired_change_seed_sd": 0.001095748113749267
+  },
+  {
+    "method": "lung_distance",
+    "condition": "distance_only_dilated",
+    "mean_dice": 0.6930586675754616,
+    "dice_seed_sd": 0.016033591253847512,
+    "mean_paired_dice_change": 0.0002946960171203254,
+    "paired_change_seed_sd": 0.001321773894395525
+  }
+]

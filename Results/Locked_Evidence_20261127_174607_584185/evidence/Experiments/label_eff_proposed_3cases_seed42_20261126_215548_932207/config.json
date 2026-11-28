@@ -1,0 +1,45 @@
+{
+  "architecture": "Compact Swin-inspired 3D",
+  "initialization": "MiM-inspired self-supervised encoder",
+  "pretrained_encoder": "Experiments/swin3d_mim_inspired_pretrain_seed42_20261126_212108_085803/pretrained_encoder.pt",
+  "pretrained_encoder_sha256": "9d5e1d9bb5e9ba4c015ecc9ae0f1510cdcaafd4d1c4be8093c6e7ad4a931627c",
+  "pretraining_updates": 600,
+  "decoder_initialization": "Random, seed 42",
+  "encoder_frozen": false,
+  "exact_published_mim_reproduction": false,
+  "input": "CT + supplied lung mask + normalized 3D distance",
+  "input_channels": 3,
+  "anatomical_embedding_initialization": "Zero",
+  "lung_source": "Supplied reference lung segmentation",
+  "seed": 42,
+  "epochs": 5,
+  "steps_per_epoch": 120,
+  "patch_size": [
+    32,
+    64,
+    64
+  ],
+  "batch_size": 1,
+  "learning_rate": 0.001,
+  "loss": "BCE + soft Dice",
+  "foreground_centered_sampling": 0.5,
+  "threads": 4,
+  "device": "CPU",
+  "train": [
+    "coronacases_001",
+    "coronacases_002",
+    "coronacases_006"
+  ],
+  "validation": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "reserved": [
+    "coronacases_009",
+    "coronacases_010"
+  ],
+  "threshold": 0.5,
+  "checkpoint_selection": "Validation case-mean Dice",
+  "evaluation": "Full resized volume, original patch averaging",
+  "scope": "COVID supporting experiment, not trauma validation"
+}

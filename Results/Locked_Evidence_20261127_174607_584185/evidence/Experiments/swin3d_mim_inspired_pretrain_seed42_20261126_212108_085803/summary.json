@@ -1,0 +1,14 @@
+{
+  "epochs_completed": 5,
+  "optimizer_updates": 600,
+  "initial_epoch_loss": 0.5274915402134259,
+  "final_epoch_loss": 0.18325819311042627,
+  "final_fine_mae": 0.08145089751730362,
+  "final_coarse_mae": 0.10162842978412906,
+  "runtime_seconds": 108.72849120013416,
+  "encoder_sha256": "9d5e1d9bb5e9ba4c015ecc9ae0f1510cdcaafd4d1c4be8093c6e7ad4a931627c",
+  "infection_labels_used": false,
+  "validation_cases_accessed": false,
+  "reserved_cases_accessed": false,
+  "exact_published_mim_reproduction": false
+}

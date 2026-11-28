@@ -1,0 +1,23 @@
+{
+  "automatic_lung_dice": 0.9611539282638493,
+  "supplied_lung_infection_dice": 0.6876501727704196,
+  "automatic_lung_infection_dice": 0.49517653209600526,
+  "infection_dice_change": -0.19247364067441441,
+  "lung_checkpoint_epoch": 3,
+  "lung_checkpoint_sha256": "4b2aaf436db7437a82bafde428c7eee46d1cd7bebfa7875d942ac5faa1697a6f",
+  "infection_checkpoint_sha256": "e5cfd2002f04d206d4b8cca5a54625e4ce871cc94c06df974881b72b5ed65fb2",
+  "evaluation_grid": "128x128, every slice",
+  "postprocessing": "None",
+  "thresholds": {
+    "lung": 0.5,
+    "infection": 0.5
+  },
+  "heldout_cases_accessed": false,
+  "limitations": [
+    "Two validation cases and one lung/infection seed",
+    "Infection model trained using supplied rather than automatic masks",
+    "Lung model selected using these same validation cases",
+    "No independent performance estimate for the automatic pipeline",
+    "COVID supporting experiment, not trauma validation"
+  ]
+}

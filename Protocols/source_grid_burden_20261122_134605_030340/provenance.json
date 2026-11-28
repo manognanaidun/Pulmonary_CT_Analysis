@@ -1,0 +1,22 @@
+[
+  {
+    "case": "coronacases_007",
+    "inference_folder": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Results\\nifti_inference_20261122_132938_147583",
+    "checkpoint_sha256": "e5cfd2002f04d206d4b8cca5a54625e4ce871cc94c06df974881b72b5ed65fb2",
+    "file_hashes": {
+      "lung": "982df9cd9548bb2ca7c25ba97c961b8da9a4d75edaf5160d0fae62d71751d4dc",
+      "prediction": "c899bbf87353848572281905f65f820cbccb46e4e7203ad6a53aaeebe8690dd9",
+      "reference": "4caf5b0f4294f13353f742977b519db2059117d53e7c04b14537661a2102aa29"
+    }
+  },
+  {
+    "case": "coronacases_008",
+    "inference_folder": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Results\\nifti_inference_20261122_133939_785454",
+    "checkpoint_sha256": "e5cfd2002f04d206d4b8cca5a54625e4ce871cc94c06df974881b72b5ed65fb2",
+    "file_hashes": {
+      "lung": "3eb54b0e9f95b0fa2dab12c86086b7bf72349441ed532adb8d216a45a7b866a2",
+      "prediction": "ada1ff4dc7d2413e76d69a45d0b6537e928087cc242d95a0f2138378bae6eccc",
+      "reference": "2c4e034ad0def5e58ab10a2332f8e18b0233fb59364930ad944067a25bf4193d"
+    }
+  }
+]

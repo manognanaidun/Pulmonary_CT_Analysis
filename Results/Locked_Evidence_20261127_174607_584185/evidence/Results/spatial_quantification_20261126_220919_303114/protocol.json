@@ -1,0 +1,17 @@
+{
+  "source": "Results/final_3d_reserved_evaluation_20261126_220020_214268",
+  "cases": [
+    "coronacases_009",
+    "coronacases_010"
+  ],
+  "evaluation_grid": "128x128, all slices",
+  "component_connectivity": 26,
+  "peripheral_definition": "Lowest quartile of supplied lung distance values",
+  "central_definition": "Remaining intralung voxels",
+  "regional_definition": "Three equal slice-index sections of lung extent",
+  "physical_volume_reported": false,
+  "anatomical_orientation_verified": false,
+  "training_performed": false,
+  "threshold_changes": false,
+  "scope": "COVID supporting experiment"
+}

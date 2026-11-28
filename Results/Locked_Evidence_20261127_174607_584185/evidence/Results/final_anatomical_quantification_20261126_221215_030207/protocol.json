@@ -1,0 +1,80 @@
+{
+  "prediction_source": "Results/final_3d_reserved_evaluation_20261126_220020_214268",
+  "geometry": [
+    {
+      "case": "coronacases_009",
+      "source_shape": [
+        512,
+        512,
+        256
+      ],
+      "source_axes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "midline_proxy_index": 251,
+      "lung_slice_extent": [
+        5,
+        226
+      ],
+      "slice_thirds": [
+        [
+          5,
+          78
+        ],
+        [
+          79,
+          152
+        ],
+        [
+          153,
+          226
+        ]
+      ],
+      "spatial_unit": "unknown"
+    },
+    {
+      "case": "coronacases_010",
+      "source_shape": [
+        512,
+        512,
+        301
+      ],
+      "source_axes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "midline_proxy_index": 259,
+      "lung_slice_extent": [
+        64,
+        275
+      ],
+      "slice_thirds": [
+        [
+          64,
+          134
+        ],
+        [
+          135,
+          205
+        ],
+        [
+          206,
+          275
+        ]
+      ],
+      "spatial_unit": "unknown"
+    }
+  ],
+  "reconstruction": "Bilinear probability interpolation, then frozen threshold",
+  "evaluation_grid": "Original NIfTI voxel grid",
+  "laterality": "Geometric bilateral lung midpoint proxy",
+  "craniocaudal": "Three equal slice-index sections of lung extent",
+  "physical_volume_ml_reported": false,
+  "reason": "Source spatial units are unknown",
+  "threshold_changes": false,
+  "training_performed": false,
+  "scope": "COVID supporting experiment"
+}

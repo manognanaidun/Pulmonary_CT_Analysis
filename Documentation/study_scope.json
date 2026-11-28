@@ -1,0 +1,33 @@
+{
+  "study": "Anatomically guided pulmonary CT infection segmentation",
+  "dataset": "CoronaCases",
+  "methods": [
+    "CT-only baseline",
+    "CT + lung mask",
+    "CT + lung mask + distance transform"
+  ],
+  "infection_seeds": [
+    42,
+    43,
+    44
+  ],
+  "validation_cases": [
+    "007",
+    "008"
+  ],
+  "heldout_cases": [
+    "009",
+    "010"
+  ],
+  "automatic_lung_seed": 42,
+  "limitations": [
+    "COVID infection proof-of-concept, not trauma validation",
+    "Small evaluation cohort",
+    "Patient independence not independently verified",
+    "Anatomical models require supplied lung masks",
+    "Automatic pipeline evaluated on development cases only",
+    "Physical spatial units remain unverified",
+    "Seed variability is not patient-level uncertainty",
+    "No claim of clinical readiness"
+  ]
+}

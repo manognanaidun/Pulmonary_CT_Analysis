@@ -1,0 +1,18 @@
+{
+  "threshold": 0.5,
+  "grid": "128x128 in-plane; all validation slices",
+  "checkpoint_selection": "Highest validation mean Dice within five epochs",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "reserved_cases_evaluated": false,
+  "limitations": [
+    "Patient independence remains unverified",
+    "Only two validation cases",
+    "SD across seeds is not patient-level uncertainty",
+    "Supplied reference lung masks",
+    "COVID infection experiment, not contusion validation"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "Exploratory validation-only mask sensitivity test",
+  "cases": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "conditions": [
+    "reference",
+    "eroded_1voxel",
+    "dilated_1voxel"
+  ],
+  "perturbation": "One iteration, six-connected 3D voxel footprint",
+  "physical_perturbation_size": "Not fixed in mm; depends on native voxel sampling",
+  "distance": "Recomputed on perturbed native 3D mask using original spacing, zero padding and per-volume maximum normalization, then resized",
+  "ct_and_infection_reference": "Unchanged",
+  "threshold": 0.5,
+  "postprocessing": "None",
+  "outside_lung_evaluation": "Always against unchanged supplied lung mask",
+  "baseline": "Inferred once per case/seed; reused across conditions",
+  "retraining": false,
+  "heldout_cases_accessed": false,
+  "limitations": [
+    "Controlled morphology is not a model of clinical segmentation errors",
+    "Two validation cases only",
+    "Seed SD is not patient-level uncertainty",
+    "Mask and distance change together in the three-channel model",
+    "COVID supporting experiment, not trauma validation"
+  ]
+}

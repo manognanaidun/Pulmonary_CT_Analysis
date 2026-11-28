@@ -1,0 +1,6 @@
+method,supervised_training_validation_seconds,pretraining_pipeline_seconds,combined_pipeline_seconds,supervised_epochs,supervised_optimizer_updates,device
+unet,565.8793027000502,0.0,565.8793027000502,5,600,Laptop CPU
+supervised,63.51916559995152,0.0,63.51916559995152,5,600,Laptop CPU
+ssl,73.73031030013226,108.72849120013416,182.45880150026642,5,600,Laptop CPU
+anatomy,87.06061460007913,0.0,87.06061460007913,5,600,Laptop CPU
+proposed,77.96170430001803,108.72849120013416,186.69019550015219,5,600,Laptop CPU

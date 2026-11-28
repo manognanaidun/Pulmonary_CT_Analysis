@@ -1,0 +1,13 @@
+# Pulmonary CT Analysis
+# Recorded environment: Python 3.11.18
+# PyTorch CPU build
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2
+nibabel==5.5.0
+pydicom==3.0.2
+scikit-image==0.26.0
+torch==2.15.0+cpu

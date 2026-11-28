@@ -1,0 +1,346 @@
+{
+  "scope": "COVID supporting experiment",
+  "status": "Frozen before 3D reserved-case evaluation",
+  "seed": 42,
+  "patch_size": [
+    32,
+    64,
+    64
+  ],
+  "stride": [
+    16,
+    32,
+    32
+  ],
+  "reconstruction": "Gaussian-weighted probability averaging",
+  "gaussian_sigma_normalized": 0.4,
+  "minimum_gaussian_weight": 0.001,
+  "postprocessing": "None",
+  "validation_cases": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "reserved_cases": [
+    "coronacases_009",
+    "coronacases_010"
+  ],
+  "models": [
+    {
+      "method": "supervised",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 1,
+      "labeled_cases": 6,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002",
+        "coronacases_003",
+        "coronacases_004",
+        "coronacases_005",
+        "coronacases_006"
+      ],
+      "checkpoint": "Experiments/swin3d_baseline_seed42_20261126_211721_895382/best_model.pt",
+      "checkpoint_sha256": "a7e0559dc770cfac58548bbfdc1345c38b2ea4298aedb47c59aaaaa45054b6a0",
+      "checkpoint_epoch": 5,
+      "threshold": 0.5,
+      "validation_dice": 0.5849769264746612,
+      "evaluation_source": "Results/swin3d_threshold_overlap_20261126_211928_856669"
+    },
+    {
+      "method": "ssl",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 1,
+      "labeled_cases": 6,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002",
+        "coronacases_003",
+        "coronacases_004",
+        "coronacases_005",
+        "coronacases_006"
+      ],
+      "checkpoint": "Experiments/swin3d_ssl_finetune_seed42_20261126_212400_540213/best_model.pt",
+      "checkpoint_sha256": "0f224522e6a2c92fd1f255aa201c8c1dc9f67a417f7239ec342a3a38e246b770",
+      "checkpoint_epoch": 5,
+      "threshold": 0.85,
+      "validation_dice": 0.5445071089210007,
+      "evaluation_source": "Results/swin3d_ssl_threshold_overlap_20261126_212603_214131"
+    },
+    {
+      "method": "anatomy",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 3,
+      "labeled_cases": 6,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002",
+        "coronacases_003",
+        "coronacases_004",
+        "coronacases_005",
+        "coronacases_006"
+      ],
+      "checkpoint": "Experiments/swin3d_supervised_anatomy_seed42_20261126_212901_220502/best_model.pt",
+      "checkpoint_sha256": "a4fe0f3d2075334a62d2768e6b84d8b54be8108ca510fb7a293148b94382d216",
+      "checkpoint_epoch": 5,
+      "threshold": 0.525,
+      "validation_dice": 0.607583527610895,
+      "evaluation_source": "Results/swin3d_supervised_anatomy_threshold_overlap_20261126_213038_367295"
+    },
+    {
+      "method": "proposed",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 3,
+      "labeled_cases": 6,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002",
+        "coronacases_003",
+        "coronacases_004",
+        "coronacases_005",
+        "coronacases_006"
+      ],
+      "checkpoint": "Experiments/swin3d_ssl_anatomy_seed42_20261126_212622_039642/best_model.pt",
+      "checkpoint_sha256": "ac9633de73dd9e3b26285eee39d6ed334c9561bd8110d3da6d7a95dcee7d85fe",
+      "checkpoint_epoch": 5,
+      "threshold": 0.55,
+      "validation_dice": 0.6206267878795918,
+      "evaluation_source": "Results/swin3d_ssl_anatomy_threshold_overlap_20261126_212841_190845"
+    },
+    {
+      "method": "supervised",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 1,
+      "labeled_cases": 1,
+      "training_cases": [
+        "coronacases_001"
+      ],
+      "checkpoint": "Experiments/label_eff_supervised_1cases_seed42_20261126_213157_885639/best_model.pt",
+      "checkpoint_sha256": "e17b86e9cada4d5983f181556a4a31a676079ac936183a3a7425ffccbc440a0f",
+      "checkpoint_epoch": 5,
+      "threshold": 0.625,
+      "validation_dice": 0.35908319028999774,
+      "evaluation_source": "Results/label_eff_eval_supervised_1cases_20261126_213318_230812"
+    },
+    {
+      "method": "ssl",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 1,
+      "labeled_cases": 1,
+      "training_cases": [
+        "coronacases_001"
+      ],
+      "checkpoint": "Experiments/label_eff_ssl_1cases_seed42_20261126_213349_698574/best_model.pt",
+      "checkpoint_sha256": "91660e00020c21b2244b9f944d8befc6d6e710ea9c431fd9e830c3e44de79c68",
+      "checkpoint_epoch": 5,
+      "threshold": 0.525,
+      "validation_dice": 0.33528180371950045,
+      "evaluation_source": "Results/label_eff_eval_ssl_1cases_20261126_213507_698356"
+    },
+    {
+      "method": "anatomy",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 3,
+      "labeled_cases": 1,
+      "training_cases": [
+        "coronacases_001"
+      ],
+      "checkpoint": "Experiments/label_eff_anatomy_1cases_seed42_20261126_213538_667719/best_model.pt",
+      "checkpoint_sha256": "f8566453017f74a9a5c041a59fe84a66a19d5608351d7c1757f452adc86a487f",
+      "checkpoint_epoch": 5,
+      "threshold": 0.5,
+      "validation_dice": 0.4722876125784804,
+      "evaluation_source": "Results/label_eff_eval_anatomy_1cases_20261126_213754_926376"
+    },
+    {
+      "method": "proposed",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 3,
+      "labeled_cases": 1,
+      "training_cases": [
+        "coronacases_001"
+      ],
+      "checkpoint": "Experiments/label_eff_proposed_1cases_seed42_20261126_213854_355389/best_model.pt",
+      "checkpoint_sha256": "e4f1a8eda90b9e7b9bf0e35089164da8dd81bbfafaae631cc4d33d0442fa3cfc",
+      "checkpoint_epoch": 4,
+      "threshold": 0.5,
+      "validation_dice": 0.44353033396742125,
+      "evaluation_source": "Results/label_eff_eval_proposed_1cases_20261126_214043_509757"
+    },
+    {
+      "method": "supervised",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 1,
+      "labeled_cases": 2,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002"
+      ],
+      "checkpoint": "Experiments/label_eff_supervised_2cases_seed42_20261126_214112_893171/best_model.pt",
+      "checkpoint_sha256": "5b6af64b47e6c20113a1165f03498eb9c6f600d532b3c59698475d3f52d3e4fc",
+      "checkpoint_epoch": 5,
+      "threshold": 0.575,
+      "validation_dice": 0.4511827552087926,
+      "evaluation_source": "Results/label_eff_eval_supervised_2cases_20261126_214239_020609"
+    },
+    {
+      "method": "ssl",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 1,
+      "labeled_cases": 2,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002"
+      ],
+      "checkpoint": "Experiments/label_eff_ssl_2cases_seed42_20261126_214309_182009/best_model.pt",
+      "checkpoint_sha256": "dd339a9fd569c82d52370b1de30131eb8943847d8cf56f31d8fc0f539d329163",
+      "checkpoint_epoch": 4,
+      "threshold": 0.525,
+      "validation_dice": 0.49314686413757736,
+      "evaluation_source": "Results/label_eff_eval_ssl_2cases_20261126_214433_774339"
+    },
+    {
+      "method": "anatomy",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 3,
+      "labeled_cases": 2,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002"
+      ],
+      "checkpoint": "Experiments/label_eff_anatomy_2cases_seed42_20261126_214502_273770/best_model.pt",
+      "checkpoint_sha256": "50d802485309fab4755bd32a43b07bdb677e6841e1c8a0461b31554d60655507",
+      "checkpoint_epoch": 5,
+      "threshold": 0.5,
+      "validation_dice": 0.5029927418653315,
+      "evaluation_source": "Results/label_eff_eval_anatomy_2cases_20261126_214629_105690"
+    },
+    {
+      "method": "proposed",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 3,
+      "labeled_cases": 2,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002"
+      ],
+      "checkpoint": "Experiments/label_eff_proposed_2cases_seed42_20261126_214657_139234/best_model.pt",
+      "checkpoint_sha256": "e0550628bbe77db7ead262491fdd534b7443c9ed5bbfa51cbcaf0207e870c959",
+      "checkpoint_epoch": 4,
+      "threshold": 0.5,
+      "validation_dice": 0.5535659621474686,
+      "evaluation_source": "Results/label_eff_eval_proposed_2cases_20261126_214831_282783"
+    },
+    {
+      "method": "supervised",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 1,
+      "labeled_cases": 3,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002",
+        "coronacases_006"
+      ],
+      "checkpoint": "Experiments/label_eff_supervised_3cases_seed42_20261126_214901_648341/best_model.pt",
+      "checkpoint_sha256": "cdeedfd28db136431fc01ad7d7170b0a92a3cbc670226e11a265a3f40c41a4dd",
+      "checkpoint_epoch": 5,
+      "threshold": 0.525,
+      "validation_dice": 0.540292178510178,
+      "evaluation_source": "Results/label_eff_eval_supervised_3cases_20261126_215024_722926"
+    },
+    {
+      "method": "ssl",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 1,
+      "labeled_cases": 3,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002",
+        "coronacases_006"
+      ],
+      "checkpoint": "Experiments/label_eff_ssl_3cases_seed42_20261126_215050_712928/best_model.pt",
+      "checkpoint_sha256": "b2c92106ef809c236e3d20c6387d244cafbf9722117ef49deacf52df9084088e",
+      "checkpoint_epoch": 4,
+      "threshold": 0.55,
+      "validation_dice": 0.42373364882872155,
+      "evaluation_source": "Results/label_eff_eval_ssl_3cases_20261126_215329_622301"
+    },
+    {
+      "method": "anatomy",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 3,
+      "labeled_cases": 3,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002",
+        "coronacases_006"
+      ],
+      "checkpoint": "Experiments/label_eff_anatomy_3cases_seed42_20261126_215405_973614/best_model.pt",
+      "checkpoint_sha256": "f6a977d2164bfb7598e0cf7d915be6ed95e109b23af91f3991ce64026b7ebadc",
+      "checkpoint_epoch": 5,
+      "threshold": 0.5,
+      "validation_dice": 0.5745258435316112,
+      "evaluation_source": "Results/label_eff_eval_anatomy_3cases_20261126_215528_004901"
+    },
+    {
+      "method": "proposed",
+      "architecture": "CompactSwin3D",
+      "embedding_dimension": 16,
+      "input_channels": 3,
+      "labeled_cases": 3,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002",
+        "coronacases_006"
+      ],
+      "checkpoint": "Experiments/label_eff_proposed_3cases_seed42_20261126_215548_932207/best_model.pt",
+      "checkpoint_sha256": "9cd8f3b7e5f3acc867a46fd30eff533bdcc9a9ca99e8d7b61e9fb2134f618a22",
+      "checkpoint_epoch": 5,
+      "threshold": 0.525,
+      "validation_dice": 0.5918461888615549,
+      "evaluation_source": "Results/label_eff_eval_proposed_3cases_20261126_215700_125039"
+    },
+    {
+      "method": "unet",
+      "architecture": "CompactUNet3D",
+      "base_channels": 8,
+      "input_channels": 1,
+      "labeled_cases": 6,
+      "training_cases": [
+        "coronacases_001",
+        "coronacases_002",
+        "coronacases_003",
+        "coronacases_004",
+        "coronacases_005",
+        "coronacases_006"
+      ],
+      "checkpoint": "Experiments/unet3d_baseline_seed42_20261126_193943_513807/best_model.pt",
+      "checkpoint_sha256": "f8a19607543ed46931a68e18988e54c14dfd43db3de687200df8f71cc8fe64e9",
+      "checkpoint_epoch": 4,
+      "threshold": 0.675,
+      "validation_dice": 0.588760062438896
+    }
+  ],
+  "limitations": [
+    "Single model seed",
+    "Single nested label subset sequence",
+    "Two reserved cases",
+    "Reserved cases previously evaluated in 2D study",
+    "Supplied lung masks required by anatomical models",
+    "Patient independence not independently verified",
+    "Not trauma-specific validation"
+  ]
+}

@@ -1,0 +1,1147 @@
+[
+  {
+    "file": "Code\\audit_channel_ablation.py",
+    "line": 332,
+    "text": "    \"heldout_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\audit_final_3d_research.py",
+    "line": 46,
+    "text": "reserved = latest_completed("
+  },
+  {
+    "file": "Code\\audit_final_3d_research.py",
+    "line": 47,
+    "text": "    \"final_3d_reserved_evaluation_\","
+  },
+  {
+    "file": "Code\\audit_final_3d_research.py",
+    "line": 74,
+    "text": "    reserved / \"per_case_metrics.csv\""
+  },
+  {
+    "file": "Code\\audit_final_3d_research.py",
+    "line": 78,
+    "text": "    reserved / \"aggregate_metrics.csv\""
+  },
+  {
+    "file": "Code\\audit_final_3d_research.py",
+    "line": 101,
+    "text": "    \"reserved_model_case_evaluations\": 34,"
+  },
+  {
+    "file": "Code\\audit_final_3d_research.py",
+    "line": 107,
+    "text": "        \"reserved_evaluation\":"
+  },
+  {
+    "file": "Code\\audit_final_3d_research.py",
+    "line": 108,
+    "text": "            reserved.relative_to(ROOT).as_posix(),"
+  },
+  {
+    "file": "Code\\audit_mask_robustness.py",
+    "line": 309,
+    "text": "    \"heldout_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\audit_source_geometry.py",
+    "line": 99,
+    "text": "        \"source_affine_preserved\": affine_match,"
+  },
+  {
+    "file": "Code\\audit_source_geometry.py",
+    "line": 100,
+    "text": "        \"source_shape_preserved\": shape_match,"
+  },
+  {
+    "file": "Code\\audit_source_geometry.py",
+    "line": 101,
+    "text": "        \"source_slice_order_preserved\": slice_match,"
+  },
+  {
+    "file": "Code\\audit_validation_containment.py",
+    "line": 170,
+    "text": "    \"heldout_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\build_final_research_package.py",
+    "line": 222,
+    "text": "reserved = ROOT / audit[\"sources\"][\"reserved_evaluation\"]"
+  },
+  {
+    "file": "Code\\build_final_research_package.py",
+    "line": 226,
+    "text": "    reserved / \"aggregate_metrics.csv\""
+  },
+  {
+    "file": "Code\\build_final_research_package.py",
+    "line": 264,
+    "text": "        \"reserved_dice_128\":"
+  },
+  {
+    "file": "Code\\build_final_research_package.py",
+    "line": 266,
+    "text": "        \"reserved_dice_source_grid\":"
+  },
+  {
+    "file": "Code\\build_final_research_package.py",
+    "line": 268,
+    "text": "        \"reserved_iou_source_grid\":"
+  },
+  {
+    "file": "Code\\compare_leaky_validation.py",
+    "line": 179,
+    "text": "    \"reserved_cases_evaluated\": False"
+  },
+  {
+    "file": "Code\\consolidate_complete_research.py",
+    "line": 124,
+    "text": "    \"reserved_model_case_evaluations\": 34,"
+  },
+  {
+    "file": "Code\\consolidate_complete_research.py",
+    "line": 140,
+    "text": "        \"Two reserved evaluation cases\","
+  },
+  {
+    "file": "Code\\consolidate_final_deliverables.py",
+    "line": 118,
+    "text": "    \"heldout_cases\": [\"009\", \"010\"],"
+  },
+  {
+    "file": "Code\\evaluate_automatic_lung_downstream.py",
+    "line": 241,
+    "text": "    \"heldout_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_final_3d_reserved.py",
+    "line": 31,
+    "text": "CASES = manifest[\"reserved_cases\"]"
+  },
+  {
+    "file": "Code\\evaluate_final_3d_reserved.py",
+    "line": 36,
+    "text": "    \"coronacases_009\","
+  },
+  {
+    "file": "Code\\evaluate_final_3d_reserved.py",
+    "line": 37,
+    "text": "    \"coronacases_010\""
+  },
+  {
+    "file": "Code\\evaluate_final_3d_reserved.py",
+    "line": 43,
+    "text": "    \"final_3d_reserved_evaluation_\" +"
+  },
+  {
+    "file": "Code\\evaluate_final_3d_reserved.py",
+    "line": 534,
+    "text": "    OUT / \"reserved_label_efficiency.png\","
+  },
+  {
+    "file": "Code\\evaluate_final_3d_reserved.py",
+    "line": 539,
+    "text": "    OUT / \"reserved_label_efficiency.pdf\","
+  },
+  {
+    "file": "Code\\evaluate_final_3d_reserved.py",
+    "line": 616,
+    "text": "    OUT / \"reserved_segmentation_comparison.png\","
+  },
+  {
+    "file": "Code\\evaluate_final_3d_reserved.py",
+    "line": 621,
+    "text": "    OUT / \"reserved_segmentation_comparison.pdf\","
+  },
+  {
+    "file": "Code\\evaluate_final_3d_reserved.py",
+    "line": 629,
+    "text": "    \"reserved_cases\": CASES,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_anatomy_1cases_20261126_213538_667719.py",
+    "line": 393,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_anatomy_2cases_20261126_214502_273770.py",
+    "line": 393,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_anatomy_3cases_20261126_215405_973614.py",
+    "line": 393,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_proposed_1cases_20261126_213854_355389.py",
+    "line": 393,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_proposed_2cases_20261126_214657_139234.py",
+    "line": 393,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_proposed_3cases_20261126_215548_932207.py",
+    "line": 393,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_ssl_1cases_20261126_213349_698574.py",
+    "line": 385,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_ssl_2cases_20261126_214309_182009.py",
+    "line": 385,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_ssl_3cases_20261126_215050_712928.py",
+    "line": 385,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_supervised_1cases_20261126_213157_885639.py",
+    "line": 385,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_supervised_2cases_20261126_214112_893171.py",
+    "line": 385,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_label_eff_supervised_3cases_20261126_214901_648341.py",
+    "line": 385,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_reserved_cases.py",
+    "line": 12,
+    "text": "OUT = ROOT / \"Results/heldout_cases\""
+  },
+  {
+    "file": "Code\\evaluate_reserved_cases.py",
+    "line": 21,
+    "text": "reserved = [\"coronacases_009\", \"coronacases_010\"]"
+  },
+  {
+    "file": "Code\\evaluate_reserved_cases.py",
+    "line": 25,
+    "text": "# Validate all checkpoint metadata before evaluating reserved images."
+  },
+  {
+    "file": "Code\\evaluate_reserved_cases.py",
+    "line": 52,
+    "text": "        if sorted(split[\"reserved\"]) != reserved:"
+  },
+  {
+    "file": "Code\\evaluate_reserved_cases.py",
+    "line": 53,
+    "text": "            raise RuntimeError(\"Unexpected reserved cases.\")"
+  },
+  {
+    "file": "Code\\evaluate_reserved_cases.py",
+    "line": 54,
+    "text": "        if set(reserved) & (set(split[\"train\"]) | set(split[\"validation\"])):"
+  },
+  {
+    "file": "Code\\evaluate_reserved_cases.py",
+    "line": 62,
+    "text": "    \"reserved_cases\": reserved,"
+  },
+  {
+    "file": "Code\\evaluate_reserved_cases.py",
+    "line": 104,
+    "text": "    for case in reserved:"
+  },
+  {
+    "file": "Code\\evaluate_reserved_cases.py",
+    "line": 159,
+    "text": "            \"heldout_case_mean_dice\": float(np.mean(values))"
+  },
+  {
+    "file": "Code\\evaluate_reserved_cases.py",
+    "line": 165,
+    "text": "        r[\"heldout_case_mean_dice\"]"
+  },
+  {
+    "file": "Code\\evaluate_swin3d_ssl_anatomy_thresholds.py",
+    "line": 393,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_swin3d_ssl_thresholds.py",
+    "line": 385,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_swin3d_supervised_anatomy_20261126_212901_220502.py",
+    "line": 393,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_swin3d_thresholds.py",
+    "line": 385,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\evaluate_unet3d_thresholds.py",
+    "line": 385,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\final_quantitative_analysis.py",
+    "line": 48,
+    "text": "    \"coronacases_009\","
+  },
+  {
+    "file": "Code\\final_quantitative_analysis.py",
+    "line": 49,
+    "text": "    \"coronacases_010\""
+  },
+  {
+    "file": "Code\\final_quantitative_analysis.py",
+    "line": 446,
+    "text": "        float(record[\"reserved_dice_128\"]),"
+  },
+  {
+    "file": "Code\\final_quantitative_analysis.py",
+    "line": 547,
+    "text": "        \"Two reserved cases\","
+  },
+  {
+    "file": "Code\\freeze_3d_evaluation_manifest.py",
+    "line": 66,
+    "text": "    assert summary[\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\freeze_3d_evaluation_manifest.py",
+    "line": 68,
+    "text": "        split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\freeze_3d_evaluation_manifest.py",
+    "line": 141,
+    "text": "    \"status\": \"Frozen before 3D reserved-case evaluation\","
+  },
+  {
+    "file": "Code\\freeze_3d_evaluation_manifest.py",
+    "line": 151,
+    "text": "    \"reserved_cases\": split[\"reserved\"],"
+  },
+  {
+    "file": "Code\\freeze_3d_evaluation_manifest.py",
+    "line": 156,
+    "text": "        \"Two reserved cases\","
+  },
+  {
+    "file": "Code\\freeze_3d_evaluation_manifest.py",
+    "line": 173,
+    "text": "print(\"Reserved cases:\", split[\"reserved\"])"
+  },
+  {
+    "file": "Code\\freeze_unet3d_baseline.py",
+    "line": 27,
+    "text": "assert summary[\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\freeze_unet3d_baseline.py",
+    "line": 49,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\inspect_distance_activations.py",
+    "line": 19,
+    "text": "# Training case only; no reserved cases."
+  },
+  {
+    "file": "Code\\plot_final_comparison.py",
+    "line": 20,
+    "text": "heldout = read(\"Results/heldout_cases/per_seed_metrics.csv\")"
+  },
+  {
+    "file": "Code\\plot_final_comparison.py",
+    "line": 30,
+    "text": "    (axes[1], heldout, \"heldout_case_mean_dice\", \"Held-out cases\")"
+  },
+  {
+    "file": "Code\\plot_final_comparison.py",
+    "line": 74,
+    "text": "fig.savefig(out / \"validation_heldout_comparison.png\", dpi=300)"
+  },
+  {
+    "file": "Code\\plot_final_comparison.py",
+    "line": 75,
+    "text": "fig.savefig(out / \"validation_heldout_comparison.pdf\")"
+  },
+  {
+    "file": "Code\\plot_heldout_errors.py",
+    "line": 26,
+    "text": "with (ROOT / \"Results/heldout_cases/per_case_metrics.csv\").open("
+  },
+  {
+    "file": "Code\\plot_heldout_errors.py",
+    "line": 33,
+    "text": "for case in (\"coronacases_009\", \"coronacases_010\"):"
+  },
+  {
+    "file": "Code\\plot_heldout_errors.py",
+    "line": 123,
+    "text": "    path = OUT / f\"{case}_heldout_errors_seed42.png\""
+  },
+  {
+    "file": "Code\\prepare_channel_ablation.py",
+    "line": 95,
+    "text": "print(\"Original robustness script preserved.\")"
+  },
+  {
+    "file": "Code\\prepare_swin3d_ssl_finetune.py",
+    "line": 64,
+    "text": "assert pretrained[\"config\"][\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\prepare_swin3d_ssl_finetune.py",
+    "line": 108,
+    "text": "print(\"Decoder initialization preserved: PASS\")"
+  },
+  {
+    "file": "Code\\pretrain_swin3d_mim_inspired.py",
+    "line": 39,
+    "text": "assert not set(train_ids) & set(split[\"reserved\"])"
+  },
+  {
+    "file": "Code\\pretrain_swin3d_mim_inspired.py",
+    "line": 213,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\pretrain_swin3d_mim_inspired.py",
+    "line": 485,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\quantify_3d_spatial_distribution.py",
+    "line": 17,
+    "text": "        \"final_3d_reserved_evaluation_*\""
+  },
+  {
+    "file": "Code\\quantify_3d_spatial_distribution.py",
+    "line": 46,
+    "text": "    \"coronacases_009\","
+  },
+  {
+    "file": "Code\\quantify_3d_spatial_distribution.py",
+    "line": 47,
+    "text": "    \"coronacases_010\""
+  },
+  {
+    "file": "Code\\quantify_final_anatomical.py",
+    "line": 22,
+    "text": "        \"final_3d_reserved_evaluation_*\""
+  },
+  {
+    "file": "Code\\run_label_efficiency.py",
+    "line": 83,
+    "text": "    \"reserved\": split[\"reserved\"],"
+  },
+  {
+    "file": "Code\\run_label_efficiency.py",
+    "line": 163,
+    "text": "    assert summary[\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\run_label_efficiency.py",
+    "line": 164,
+    "text": "    assert training_summary[\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\run_label_efficiency.py",
+    "line": 398,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_automatic_lung.py",
+    "line": 113,
+    "text": "    \"heldout_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_baseline_leaky_seed43.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_baseline_leaky_seed44.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_baseline_leaky_trial.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_baseline_trial.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_1cases.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_1cases.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_1cases.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_1cases.py",
+    "line": 277,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_1cases.py",
+    "line": 427,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_2cases.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_2cases.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_2cases.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_2cases.py",
+    "line": 277,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_2cases.py",
+    "line": 427,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_3cases.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_3cases.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_3cases.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_3cases.py",
+    "line": 277,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_anatomy_3cases.py",
+    "line": 427,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_1cases.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_1cases.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_1cases.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_1cases.py",
+    "line": 267,
+    "text": "assert pretrained[\"config\"][\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_1cases.py",
+    "line": 333,
+    "text": "print(\"Decoder initialization preserved: PASS\")"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_1cases.py",
+    "line": 367,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_1cases.py",
+    "line": 517,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_2cases.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_2cases.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_2cases.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_2cases.py",
+    "line": 267,
+    "text": "assert pretrained[\"config\"][\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_2cases.py",
+    "line": 333,
+    "text": "print(\"Decoder initialization preserved: PASS\")"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_2cases.py",
+    "line": 367,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_2cases.py",
+    "line": 517,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_3cases.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_3cases.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_3cases.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_3cases.py",
+    "line": 267,
+    "text": "assert pretrained[\"config\"][\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_3cases.py",
+    "line": 333,
+    "text": "print(\"Decoder initialization preserved: PASS\")"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_3cases.py",
+    "line": 367,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_proposed_3cases.py",
+    "line": 517,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_1cases.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_1cases.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_1cases.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_1cases.py",
+    "line": 254,
+    "text": "assert pretrained[\"config\"][\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_1cases.py",
+    "line": 298,
+    "text": "print(\"Decoder initialization preserved: PASS\")"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_1cases.py",
+    "line": 329,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_1cases.py",
+    "line": 479,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_2cases.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_2cases.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_2cases.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_2cases.py",
+    "line": 254,
+    "text": "assert pretrained[\"config\"][\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_2cases.py",
+    "line": 298,
+    "text": "print(\"Decoder initialization preserved: PASS\")"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_2cases.py",
+    "line": 329,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_2cases.py",
+    "line": 479,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_3cases.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_3cases.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_3cases.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_3cases.py",
+    "line": 254,
+    "text": "assert pretrained[\"config\"][\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_3cases.py",
+    "line": 298,
+    "text": "print(\"Decoder initialization preserved: PASS\")"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_3cases.py",
+    "line": 329,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_ssl_3cases.py",
+    "line": 479,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_1cases.py",
+    "line": 37,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_1cases.py",
+    "line": 40,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_1cases.py",
+    "line": 41,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_1cases.py",
+    "line": 249,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_1cases.py",
+    "line": 399,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_2cases.py",
+    "line": 37,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_2cases.py",
+    "line": 40,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_2cases.py",
+    "line": 41,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_2cases.py",
+    "line": 249,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_2cases.py",
+    "line": 399,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_3cases.py",
+    "line": 37,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_3cases.py",
+    "line": 40,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_3cases.py",
+    "line": 41,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_3cases.py",
+    "line": 249,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_label_eff_supervised_3cases.py",
+    "line": 399,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_lung_context_leaky_seed43.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_lung_context_leaky_seed44.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_lung_context_leaky_trial.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_lung_context_trial.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_lung_distance_leaky_seed43.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_lung_distance_leaky_seed44.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_lung_distance_leaky_trial.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_lung_distance_trial.py",
+    "line": 27,
+    "text": "    \"reserved\": [\"coronacases_009\", \"coronacases_010\"],"
+  },
+  {
+    "file": "Code\\train_swin3d_baseline.py",
+    "line": 37,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_swin3d_baseline.py",
+    "line": 40,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_swin3d_baseline.py",
+    "line": 41,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_swin3d_baseline.py",
+    "line": 249,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_swin3d_baseline.py",
+    "line": 399,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_anatomy.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_anatomy.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_anatomy.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_anatomy.py",
+    "line": 267,
+    "text": "assert pretrained[\"config\"][\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_anatomy.py",
+    "line": 333,
+    "text": "print(\"Decoder initialization preserved: PASS\")"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_anatomy.py",
+    "line": 367,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_anatomy.py",
+    "line": 517,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_finetune.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_finetune.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_finetune.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_finetune.py",
+    "line": 254,
+    "text": "assert pretrained[\"config\"][\"reserved_cases_accessed\"] is False"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_finetune.py",
+    "line": 298,
+    "text": "print(\"Decoder initialization preserved: PASS\")"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_finetune.py",
+    "line": 329,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_swin3d_ssl_finetune.py",
+    "line": 479,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_swin3d_supervised_anatomy.py",
+    "line": 38,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_swin3d_supervised_anatomy.py",
+    "line": 41,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_swin3d_supervised_anatomy.py",
+    "line": 42,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_swin3d_supervised_anatomy.py",
+    "line": 277,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_swin3d_supervised_anatomy.py",
+    "line": 427,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\train_unet3d_baseline.py",
+    "line": 37,
+    "text": "reserved_ids = split[\"reserved\"]"
+  },
+  {
+    "file": "Code\\train_unet3d_baseline.py",
+    "line": 40,
+    "text": "assert not set(train_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_unet3d_baseline.py",
+    "line": 41,
+    "text": "assert not set(val_ids) & set(reserved_ids)"
+  },
+  {
+    "file": "Code\\train_unet3d_baseline.py",
+    "line": 249,
+    "text": "    \"reserved\": reserved_ids,"
+  },
+  {
+    "file": "Code\\train_unet3d_baseline.py",
+    "line": 399,
+    "text": "    \"reserved_cases_accessed\": False,"
+  },
+  {
+    "file": "Code\\verify_three_seed_results.py",
+    "line": 60,
+    "text": "    if set(split[\"reserved\"]) & ("
+  },
+  {
+    "file": "Code\\verify_three_seed_results.py",
+    "line": 150,
+    "text": "    \"reserved_cases_evaluated\": False,"
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\refine_synthetic_predictions.py",
+    "line": 89,
+    "text": "    require(not set(cases) & set(split['train'] + split['reserved']), 'Overlapping patient IDs.')"
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\refine_synthetic_predictions.py",
+    "line": 177,
+    "text": "                   validation_cases=cases, reserved_files_opened=False,"
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\synthetic_adaptation.py",
+    "line": 182,
+    "text": "    train, val, reserved = [split[k] for k in ('train', 'validation', 'reserved')]"
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\synthetic_adaptation.py",
+    "line": 184,
+    "text": "    require(all(len(ids) == len(set(ids)) for ids in (train, val, reserved)), 'Duplicate split IDs.')"
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\synthetic_adaptation.py",
+    "line": 185,
+    "text": "    require(not set(train) & set(val) and not set(train + val) & set(reserved), 'Patient overlap.')"
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\synthetic_adaptation.py",
+    "line": 201,
+    "text": "    require(set(cfg['reserved']) == set(reserved), 'Checkpoint reserved split mismatch.')"
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\synthetic_adaptation.py",
+    "line": 215,
+    "text": "    print('Reserved IDs (not opened):', reserved, flush=True)"
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\synthetic_adaptation.py",
+    "line": 220,
+    "text": "    # Check one case at a time; do not load reserved data, even for preflight."
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\synthetic_adaptation.py",
+    "line": 236,
+    "text": "                  train=train, validation=val, reserved_ids_not_opened=reserved,"
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\synthetic_adaptation.py",
+    "line": 357,
+    "text": "                   runtime_seconds=time.perf_counter()-t0, reserved_files_opened=False,"
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\synthetic_robustness.py",
+    "line": 26,
+    "text": "    a.require(not set(cases)&set(split['train']+split['reserved']), 'Overlapping split.')"
+  },
+  {
+    "file": "Code\\Robustness_Benchmark_v1\\Synthetic_Robustness_v1\\synthetic_robustness.py",
+    "line": 45,
+    "text": "                    reserved_files_opened=False, parameter_search=False,"
+  },
+  {
+    "file": "Code\\Synthetic_Adaptation_v1\\synthetic_adaptation.py",
+    "line": 182,
+    "text": "    train, val, reserved = [split[k] for k in ('train', 'validation', 'reserved')]"
+  },
+  {
+    "file": "Code\\Synthetic_Adaptation_v1\\synthetic_adaptation.py",
+    "line": 184,
+    "text": "    require(all(len(ids) == len(set(ids)) for ids in (train, val, reserved)), 'Duplicate split IDs.')"
+  },
+  {
+    "file": "Code\\Synthetic_Adaptation_v1\\synthetic_adaptation.py",
+    "line": 185,
+    "text": "    require(not set(train) & set(val) and not set(train + val) & set(reserved), 'Patient overlap.')"
+  },
+  {
+    "file": "Code\\Synthetic_Adaptation_v1\\synthetic_adaptation.py",
+    "line": 201,
+    "text": "    require(set(cfg['reserved']) == set(reserved), 'Checkpoint reserved split mismatch.')"
+  },
+  {
+    "file": "Code\\Synthetic_Adaptation_v1\\synthetic_adaptation.py",
+    "line": 215,
+    "text": "    print('Reserved IDs (not opened):', reserved, flush=True)"
+  },
+  {
+    "file": "Code\\Synthetic_Adaptation_v1\\synthetic_adaptation.py",
+    "line": 220,
+    "text": "    # Check one case at a time; do not load reserved data, even for preflight."
+  },
+  {
+    "file": "Code\\Synthetic_Adaptation_v1\\synthetic_adaptation.py",
+    "line": 236,
+    "text": "                  train=train, validation=val, reserved_ids_not_opened=reserved,"
+  },
+  {
+    "file": "Code\\Synthetic_Adaptation_v1\\synthetic_adaptation.py",
+    "line": 357,
+    "text": "                   runtime_seconds=time.perf_counter()-t0, reserved_files_opened=False,"
+  }
+]

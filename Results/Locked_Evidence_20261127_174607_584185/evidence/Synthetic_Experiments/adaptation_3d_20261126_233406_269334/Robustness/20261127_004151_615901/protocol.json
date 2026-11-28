@@ -1,0 +1,95 @@
+{
+  "scope": "SYNTHETIC DEVELOPMENT ROBUSTNESS; NOT HEMORRHAGE VALIDATION",
+  "cases": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "seeds": [
+    1103,
+    2207,
+    3301,
+    4409,
+    5501,
+    6607
+  ],
+  "refinement": {
+    "seed_probability": 0.5,
+    "growth_probability": 0.15,
+    "minimum_hu": -750.0,
+    "maximum_hu": 50.0,
+    "max_distance_model_voxels": 2.0,
+    "max_seed_hu_difference": 200.0,
+    "connectivity": 6
+  },
+  "checkpoint_sha256": "ac9633de73dd9e3b26285eee39d6ed334c9561bd8110d3da6d7a95dcee7d85fe",
+  "threshold": 0.5,
+  "reserved_files_opened": false,
+  "parameter_search": false,
+  "note": "Seeds vary generator draws jointly; not a balanced size/intensity study. Variants are not independent patients.",
+  "source_config": {
+    "scope": "SYNTHETIC OPACITY ADAPTATION; NOT HEMORRHAGE VALIDATION",
+    "train": [
+      "coronacases_001",
+      "coronacases_002",
+      "coronacases_003",
+      "coronacases_004",
+      "coronacases_005",
+      "coronacases_006"
+    ],
+    "validation": [
+      "coronacases_007",
+      "coronacases_008"
+    ],
+    "reserved_ids_not_opened": [
+      "coronacases_009",
+      "coronacases_010"
+    ],
+    "seed": 73,
+    "epochs": 3,
+    "steps": 60,
+    "learning_rate": 0.0001,
+    "patch_size": [
+      32,
+      64,
+      64
+    ],
+    "threshold": 0.5,
+    "device": "cpu",
+    "base_checkpoint": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Experiments\\swin3d_ssl_anatomy_seed42_20261126_212622_039642\\best_model.pt",
+    "base_checkpoint_sha256": "ac9633de73dd9e3b26285eee39d6ed334c9561bd8110d3da6d7a95dcee7d85fe",
+    "script_sha256": "19f409a26f7c5000f4afc78e3e1508ae63d5fd5bdf10f7c88aa19706e7f085b8",
+    "versions": {
+      "python": "3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]",
+      "numpy": "2.4.6",
+      "torch": "2.15.0+cpu"
+    },
+    "prepared_file_sha256": {
+      "coronacases_001": "2341f289874cb457a74d67ac1222bd4b2db8db2a693dc1de57691db5fd95d415",
+      "coronacases_002": "0ba30bbe8ba29b3bda03073fadddab3132862c1d0d4324b2dea1e7619afeff43",
+      "coronacases_003": "e20609f249fb521dd1128aa041f4e4729c98bae25cb218da3037a2f9823ea79f",
+      "coronacases_004": "63e00f40da951995c8a298711b0b46df5711abc62419844c67931119827d5d23",
+      "coronacases_005": "b19dcca2fa63afed3b2ba85d00b0259aca4d4e76f389e749bc2a54c02535b5ca",
+      "coronacases_006": "76c4fbb39890be1dd0b60a56464a376f534318cfaac3ec25ded432570f295b3f",
+      "coronacases_007": "207117010485a018372f60f76096ef8858ff5152cd2c439a77d37ff27d2db642",
+      "coronacases_008": "209ca175d7570803e88573f8d1c5381bf8427100ced7b9721dcaee6a67fee9db"
+    },
+    "input_channels": "CT + supplied lung + existing distance",
+    "target": "Union of existing infection labels and exact synthetic insertion support",
+    "resolution": "Prepared model grid; voxel-based shapes; no physical volume claims",
+    "checkpoint_selection": "Mean of original-infection Dice and synthetic-union Dice on fixed development validation bank",
+    "validation_status": "Development/tuning only. Patients may have been evaluated in earlier work.",
+    "comparison": "Same 3D checkpoint before and after fine-tuning; earlier 2D model is not this baseline",
+    "limitations": [
+      "Synthetic opacity, not a clinically validated contusion generator.",
+      "Supplied anatomy and infection annotations used during dataset construction.",
+      "No held-out real hemorrhage evaluation; no new independent test claim.",
+      "Metrics are on 128x128 in-plane model grid.",
+      "Changed predictions outside insertion are not automatically false positives.",
+      "No threshold sweep or postprocessing selected on these validation results."
+    ]
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "torch": "2.15.0+cpu"
+  }
+}

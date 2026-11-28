@@ -1,0 +1,250 @@
+[
+  {
+    "case": "coronacases_007",
+    "source_shape": [
+      512,
+      512,
+      249
+    ],
+    "processed_shape": [
+      249,
+      128,
+      128
+    ],
+    "source_axis_codes": [
+      "L",
+      "A",
+      "S"
+    ],
+    "processed_axis_codes": [
+      "S",
+      "A",
+      "L"
+    ],
+    "affine": [
+      [
+        -0.712890625,
+        0.0,
+        0.0,
+        183.59600830078125
+      ],
+      [
+        -0.0,
+        0.712890625,
+        0.0,
+        -182.1435546875
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0,
+        -181.9647216796875
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "spacing_header_units": [
+      0.712890625,
+      0.712890625,
+      1.0
+    ],
+    "spatial_unit": "unknown",
+    "qform_code": 0,
+    "sform_code": 2,
+    "qform_sform_agreement": null,
+    "source_affine_preserved": true,
+    "source_shape_preserved": true,
+    "source_slice_order_preserved": true,
+    "header_implied_voxel_volume_ml": null
+  },
+  {
+    "case": "coronacases_008",
+    "source_shape": [
+      512,
+      512,
+      301
+    ],
+    "processed_shape": [
+      301,
+      128,
+      128
+    ],
+    "source_axis_codes": [
+      "L",
+      "A",
+      "S"
+    ],
+    "processed_axis_codes": [
+      "S",
+      "A",
+      "L"
+    ],
+    "affine": [
+      [
+        -0.7246090173721313,
+        0.0,
+        0.0,
+        187.4975128173828
+      ],
+      [
+        -0.0,
+        0.7246090173721313,
+        0.0,
+        -184.9563446044922
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0,
+        -218.5626220703125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "spacing_header_units": [
+      0.7246090173721313,
+      0.7246090173721313,
+      1.0
+    ],
+    "spatial_unit": "unknown",
+    "qform_code": 0,
+    "sform_code": 2,
+    "qform_sform_agreement": null,
+    "source_affine_preserved": true,
+    "source_shape_preserved": true,
+    "source_slice_order_preserved": true,
+    "header_implied_voxel_volume_ml": null
+  },
+  {
+    "case": "coronacases_009",
+    "source_shape": [
+      512,
+      512,
+      256
+    ],
+    "processed_shape": [
+      256,
+      128,
+      128
+    ],
+    "source_axis_codes": [
+      "L",
+      "A",
+      "S"
+    ],
+    "processed_axis_codes": [
+      "S",
+      "A",
+      "L"
+    ],
+    "affine": [
+      [
+        -0.6835939884185791,
+        0.0,
+        0.0,
+        159.57843017578125
+      ],
+      [
+        -0.0,
+        0.6835939884185791,
+        0.0,
+        -174.4874267578125
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0,
+        -244.062744140625
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "spacing_header_units": [
+      0.6835939884185791,
+      0.6835939884185791,
+      1.0
+    ],
+    "spatial_unit": "unknown",
+    "qform_code": 0,
+    "sform_code": 2,
+    "qform_sform_agreement": null,
+    "source_affine_preserved": true,
+    "source_shape_preserved": true,
+    "source_slice_order_preserved": true,
+    "header_implied_voxel_volume_ml": null
+  },
+  {
+    "case": "coronacases_010",
+    "source_shape": [
+      512,
+      512,
+      301
+    ],
+    "processed_shape": [
+      301,
+      128,
+      128
+    ],
+    "source_axis_codes": [
+      "L",
+      "A",
+      "S"
+    ],
+    "processed_axis_codes": [
+      "S",
+      "A",
+      "L"
+    ],
+    "affine": [
+      [
+        -0.6835939884185791,
+        0.0,
+        0.0,
+        196.61578369140625
+      ],
+      [
+        -0.0,
+        0.6835939884185791,
+        0.0,
+        -174.4874267578125
+      ],
+      [
+        0.0,
+        -0.0,
+        1.0,
+        -342.1156005859375
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "spacing_header_units": [
+      0.6835939884185791,
+      0.6835939884185791,
+      1.0
+    ],
+    "spatial_unit": "unknown",
+    "qform_code": 0,
+    "sform_code": 2,
+    "qform_sform_agreement": null,
+    "source_affine_preserved": true,
+    "source_shape_preserved": true,
+    "source_slice_order_preserved": true,
+    "header_implied_voxel_volume_ml": null
+  }
+]

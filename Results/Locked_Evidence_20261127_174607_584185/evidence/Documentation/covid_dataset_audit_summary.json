@@ -1,0 +1,7 @@
+{
+  "metadata_rows": 20,
+  "structural_passes": 20,
+  "review_required": 0,
+  "unique_resolved_ct_paths": 20,
+  "note": "Structural checks do not establish patient independence, intensity units, contrast status, or annotation accuracy. No training/test split created."
+}

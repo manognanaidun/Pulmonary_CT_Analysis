@@ -1,0 +1,3 @@
+case,automatic_lung_dice,reference_infection_covered_by_automatic_lung_percent,supplied_lung_infection_dice,automatic_lung_infection_dice,infection_dice_change
+coronacases_007,0.9560817766500287,57.217591771590705,0.6520105471324984,0.34258397495558,-0.3094265721769184
+coronacases_008,0.9662260798776697,89.9322053540387,0.723289798408341,0.6477690892364305,-0.07552070917191045

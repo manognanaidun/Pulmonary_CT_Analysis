@@ -1,0 +1,34 @@
+{
+  "scope": "Exploratory validation-only channel ablation",
+  "cases": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "conditions": [
+    "reference",
+    "lung_only_eroded",
+    "lung_only_dilated",
+    "distance_only_eroded",
+    "distance_only_dilated"
+  ],
+  "perturbation": "One iteration, six-connected 3D voxel footprint",
+  "physical_perturbation_size": "Not fixed in mm; depends on native voxel sampling",
+  "distance": "Recomputed on perturbed native 3D mask using original spacing, zero padding and per-volume maximum normalization, then resized",
+  "ct_and_infection_reference": "Unchanged",
+  "channel_intervention": "lung_only: change binary lung, retain saved distance; distance_only: retain saved lung, change distance",
+  "threshold": 0.5,
+  "postprocessing": "None",
+  "outside_lung_evaluation": "Always against unchanged supplied lung mask",
+  "baseline": "Inferred once per case/seed; reused across conditions",
+  "retraining": false,
+  "heldout_cases_accessed": false,
+  "limitations": [
+    "Controlled morphology is not a model of clinical segmentation errors",
+    "Two validation cases only",
+    "Seed SD is not patient-level uncertainty",
+    "Lung and distance inputs are intentionally inconsistent in ablations",
+    "These are diagnostic interventions, not realistic deployment inputs",
+    "Source-mask changes in input_checks describe the perturbation used to construct the changed channel",
+    "COVID supporting experiment, not trauma validation"
+  ]
+}

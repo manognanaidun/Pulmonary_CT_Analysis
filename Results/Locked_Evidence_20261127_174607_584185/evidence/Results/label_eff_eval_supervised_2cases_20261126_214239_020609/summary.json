@@ -1,0 +1,18 @@
+{
+  "checkpoint_epoch": 5,
+  "best_validation_configuration": {
+    "method": "overlap_gaussian",
+    "threshold": 0.575,
+    "mean_dice": 0.4511827552087926,
+    "mean_precision": 0.3912843530683103,
+    "mean_recall": 0.549287349736475
+  },
+  "cases": [
+    "coronacases_007",
+    "coronacases_008"
+  ],
+  "runtime_seconds": 27.089702400146052,
+  "reserved_cases_accessed": false,
+  "scope": "COVID supporting experiment",
+  "limitation": "Threshold and inference method selected on the same validation cases; not an independent performance estimate."
+}

@@ -1,0 +1,3 @@
+case,method,seed,lung_voxels,predicted_infection_voxels_inside_lung,reference_infection_voxels_inside_lung,predicted_infection_percent_of_lung,reference_infection_percent_of_lung,signed_error_percentage_points,absolute_error_percentage_points,predicted_voxels_outside_lung,reference_voxels_outside_lung
+coronacases_007,CT + supplied lung mask,42,5748299,296552,180552,5.158952239610361,3.140963961686753,2.017988277923608,2.017988277923608,4872,0
+coronacases_008,CT + supplied lung mask,42,7284582,594025,552371,8.154551626984224,7.582741192288041,0.5718104346961832,0.5718104346961832,1629,0

@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Results\\validation_containment_20261121_225805\\per_case_metrics.csv",
+      "sha256": "4471ba460372f6d7ca28b13d94291cb16d0199b5a66f2ecff7148de5706e2580"
+    },
+    {
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Results\\validation_mask_robustness_20261121_230234_798897\\per_case_metrics.csv",
+      "sha256": "88aa104660557af4ea73632b4f8b678eab63f74f942445b854c9dbb3af8da389"
+    },
+    {
+      "path": "C:\\Users\\manog\\OneDrive\\Documents\\Masters Projects\\DIP\\Pulmonary_CT_Project\\Results\\validation_channel_ablation_20261122_130241_114898\\per_case_metrics.csv",
+      "sha256": "968bb27a728c28d0218a279e09d42b8ce8c327f53f67ace221826f566de3aa38"
+    }
+  ],
+  "reference_scores_agree": true,
+  "training_or_inference_performed": false,
+  "scope": "COVID validation diagnostics, not trauma validation",
+  "uncertainty": "Seed SD is not patient-level uncertainty"
+}
